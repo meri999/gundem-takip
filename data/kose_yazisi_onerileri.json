@@ -1,134 +1,121 @@
 {
- "hazirlanma": "2026-11-28",
+ "hazirlanma": "2026-12-14",
  "oneriler": [
   {
    "kategori": "Makroekonomi",
-   "baslik": "Kasım Enflasyonu Açıklanmadan Önce: Tahminler Neden Hep Aynı Yöne Sapıyor?",
-   "tez": "Aylık enflasyon tahminlerinin tutup tutmaması kadar, hangi kalemde yanıldığımız önemlidir. Sapmanın kaynağı hizmetlerse, bu politika faizinin çalışma biçimi hakkında bir şey söylüyor demektir.",
-   "zaman": "3 Aralık TÜFE açıklanmadan önce",
+   "baslik": "Faiz %36'da Sabit, Beklenti Geriledi: 2027'ye Girerken Para Politikası",
+   "tez": "Merkez Bankası yılın son toplantısında politika faizini değiştirmedi ve sıkı duruşu sürdüreceğini yazdı. Piyasanın enflasyon beklentisinin gerilemesi bu kararı destekliyor mu, yoksa beklentiler hâlâ hedefin uzağında mı? Asıl soru budur.",
+   "zaman": "Bu hafta, ocak ayındaki ilk PPK toplantısından önce",
    "gundem": [
     {
-     "tur": "haber",
-     "metin": "JPMorgan TCMB tahminlerini değiştirdi",
-     "kaynak": "BloombergHT",
-     "tarih": "2026-11-27",
-     "link": "https://www.bloomberght.com/jpmorgan-tcmb-tahminlerini-degistirdi-3795959"
+     "tur": "yayin",
+     "metin": "Faiz Oranlarına İlişkin Basın Duyurusu (2026-53)",
+     "kaynak": "TCMB",
+     "tarih": "2026-12-10",
+     "link": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-53"
     },
     {
      "tur": "haber",
-     "metin": "Merkez bankaları yeniden faiz artışı kıskacında",
-     "kaynak": "BloombergHT",
-     "tarih": "2026-11-27",
-     "link": "https://www.bloomberght.com/merkez-bankalari-yeniden-faiz-artisi-kiskacinda-3795942"
+     "metin": "Piyasanın enflasyon beklentisi geriledi",
+     "kaynak": "Bigpara",
+     "tarih": "2026-12-12",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzJsTEl3M1JZSkNXa1E0RDgtTHZMekZNVU9BUnREZnkwMGtUcDJ6bHVsREtpNXpZc0tvUG9CTVhMMkFxTjYybGpHUUNRWXVieDR1cnNwZ0llWUp2S2c3bWJzNVhPRlVIUFU1X3ducFczVUdsUUdKUEVfbW9LTjE5YmlMTXpFejdPSVppakp6bDVOd2VqUTlra2xxemJGWnJXUkFaOXp2M3M0N0pDRlNybw?oc=5"
     },
     {
-     "tur": "tarih",
-     "metin": "Tüketici Fiyat Endeksi (TÜFE), Kasım 2026",
-     "tarih": "2026-12-03"
+     "tur": "haber",
+     "metin": "Fitch Türkiye için enflasyon, faiz ve dolar tahminini duyurdu",
+     "kaynak": "Diken",
+     "tarih": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUNNaDJfcG1RVEJ4cXpSOXhEeUJIMWl6T1NXd2JIbUtnVUhlb2hwQ013WGp0dUlWUi1NTV9WZ3FvZU16Qlk5emR2MWtManFyRElhSzdIdDZTV0pjVldTc2VKZWNsaWZoS2NqbGYwTDJaRWhhZU1Nb1VIazdvcWxEdTVDaWktc0g0a3VoVF95bw?oc=5"
     }
    ],
-   "kanca": "Veri gelmeden bir hafta önce bankaların tahminlerini yan yana koyup aradaki farkı konu yapın.",
-   "acilis": "Geçen ayın beklenti ile gerçekleşme farkını açıp 'Bu fark bize ne söylüyor?' sorusuyla başlayın.",
+   "kanca": "Karar metnindeki 'enflasyon görünümünde belirgin ve kalıcı bir bozulma' koşulunu alıp hangi verinin bu koşulu tetikleyebileceğini tartışın.",
+   "acilis": "Faizin değişmediği bir kararın da bir mesaj taşıdığını, metindeki tek bir cümleyi okura göstererek açın.",
    "rakam": [
-    "JPMorgan'ın değişen tahmini (ayrıntıyı haberi açıp teyit edin)",
-    "Son üç ayın beklenti ve gerçekleşme farkı (TÜİK ve TCMB anketinden teyit edin)"
+    "Politika faizi %36, gecelik borç verme %39, borçlanma %34,5 (TCMB, 10 Aralık 2026 duyurusu)",
+    "Piyasa Katılımcıları Anketi'nde yıl sonu ve 12 ay sonrası enflasyon beklentisi (anketin kendisinden alın)",
+    "Kasım TÜFE yıllık değişimi (TÜİK bülteninden alın)"
    ],
-   "dikkat": "Kendi enflasyon tahmininizi rakamla vermeyin.",
+   "dikkat": "Fitch ve banka tahminlerini aktarırken kimin tahmini olduğunu yazın; kendi faiz tahmininizi rakamla vermeyin.",
    "dunya": "",
    "turkiye": "",
    "atif": [],
    "atif_gerekli": [
-    "TCMB Piyasa Katılımcıları Anketi",
-    "TÜİK Kasım TÜFE bülteni (3 Aralık sonrası)"
+    "TCMB Para Politikası Kurulu karar metni (10 Aralık 2026)",
+    "TCMB Piyasa Katılımcıları Anketi (Aralık)",
+    "TÜİK Kasım 2026 TÜFE bülteni"
    ]
   },
   {
    "kategori": "Makroekonomi",
-   "baslik": "Üçüncü Çeyrek Büyümesi: Rakamın Altında Ne Var?",
-   "tez": "Büyüme oranı tek başına refah haberi değildir. Tüketim, yatırım ve net ihracat bileşenlerine bakmadan o rakamdan iyi ya da kötü haber çıkarmak zordur.",
-   "zaman": "1 Aralık GSYH açıklanmadan önce",
+   "baslik": "Bütçe Maratonu Bitiyor: Genel Kuruldan Çıkan Metin Neyi Değiştirdi?",
+   "tez": "Bütçe görüşmeleri bakanlık bakanlık ilerlerken kamuoyu tartışması birkaç kaleme sıkışıyor. Kasım nakit gerçekleşmeleriyle 2027 tahminlerini yan yana okumak, hedeflerin ne kadar gerçekçi olduğunu gösterir.",
+   "zaman": "Genel Kuruldaki son oylamadan önce",
    "gundem": [
     {
-     "tur": "tarih",
-     "metin": "Dönemsel Gayrisafi Yurt İçi Hasıla (3. çeyrek)",
-     "tarih": "2026-12-01"
+     "tur": "haber",
+     "metin": "TBMM'de 2027 yılı bütçe maratonu başlıyor",
+     "kaynak": "BloombergHT",
+     "tarih": "2026-12-06",
+     "link": "https://www.bloomberght.com/tbmm-de-2027-yili-butce-maratonu-basliyor-3796714"
     },
     {
      "tur": "yayin",
-     "metin": "İmalat Sanayi Kapasite Kullanım Oranı (Kasım 2026)",
-     "kaynak": "TCMB",
-     "tarih": "2026-11-20",
-     "link": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/reel+sektor+istatistikleri/imalat+sanayi+kapasite+kullanim+orani"
+     "metin": "Kasım 2026 Hazine Nakit Gerçekleşmeleri",
+     "kaynak": "Hazine ve Maliye Bakanlığı",
+     "tarih": "2026-12-07",
+     "link": "https://api.hmb.gov.tr/2026/12/07/kasim-2026-hazine-nakit-gerceklesmeleri/"
     },
     {
      "tur": "haber",
-     "metin": "Kasım ayında ekonomik güven endeksi arttı",
-     "kaynak": "BloombergHT",
-     "tarih": "2026-11-27",
-     "link": "https://www.bloomberght.com/kasim-ayinda-ekonomik-guven-endeksi-artti-3795905"
+     "metin": "Belçika'da hükümet bütçe anlaşmazlığı nedeniyle düştü",
+     "kaynak": "NTV Gündem",
+     "tarih": "2026-12-12",
+     "link": "https://www.ntv.com.tr/turkiye/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu-1755215"
     }
    ],
-   "kanca": "Rakam gelmeden 'hangi üç soruyu soracağım' listesini yazın.",
-   "acilis": "Aynı büyüme oranının iki farklı ekonomiyi anlatabileceğini bir örnekle gösterin: tüketim destekli ve yatırım destekli büyüme.",
+   "kanca": "Bu yılın gerçekleşmesiyle gelecek yılın hedefi arasındaki farkı en büyük üç kalemde gösterin.",
+   "acilis": "Belçika'da hükümetin bütçe yüzünden düştüğü haberinden girip bütçenin neden siyasetin en sert pazarlığı olduğunu sorun.",
    "rakam": [
-    "Çeyrek büyüme oranı ve harcama bileşenleri (TÜİK bülteninden)",
-    "Kapasite kullanımının uzun dönem ortalaması (TCMB'den teyit edin)"
+    "Ocak-Kasım nakit dengesi ve faiz ödemeleri (Hazine ve Maliye Bakanlığı tablosundan alın)",
+    "2027 bütçe açığı hedefi (kanun teklifinden ya da kabul edilen metinden alın)"
    ],
-   "dikkat": "Güven endeksindeki artışı büyüme sinyali gibi sunmayın; ikisi farklı şeyleri ölçer.",
+   "dikkat": "Nakit dengesini bütçe dengesiyle karıştırmayın; ikisi farklı muhasebe temelinde hesaplanır.",
    "dunya": "",
    "turkiye": "",
    "atif": [],
    "atif_gerekli": [
-    "TÜİK GSYH bülteni (1 Aralık)",
-    "TCMB kapasite kullanım serisi"
-   ]
-  },
-  {
-   "kategori": "Makroekonomi",
-   "baslik": "2027 Bütçesi Komisyondan Geçti: Faiz Giderleri ve Vergi Gelirleri Nasıl Okunur?",
-   "tez": "Bütçede en çok tartışılan kalem çoğu zaman en az anlaşılan kalemdir. Faiz giderlerinin payı ile vergi gelirlerinin bileşimi, bütçenin hangi tercihleri yaptığını gösterir.",
-   "zaman": "Genel Kurul görüşmeleri öncesi",
-   "gundem": [
-    {
-     "tur": "haber",
-     "metin": "2027 bütçesi komisyondan geçti",
-     "kaynak": "BloombergHT",
-     "tarih": "2026-11-27",
-     "link": "https://www.bloomberght.com/2027-butcesi-komisyondan-gecti-3795986"
-    },
-    {
-     "tur": "haber",
-     "metin": "Konaklama vergisinin 2027 sonuna kadar yüzde 1 olarak uygulanmasına devam edilecek",
-     "kaynak": "AA Ekonomi",
-     "tarih": "2026-11-28",
-     "link": "https://www.aa.com.tr/tr/ekonomi/konaklama-vergisinin-2027-sonuna-kadar-yuzde-1-olarak-uygulanmasina-devam-edilecek/4141116"
-    }
-   ],
-   "kanca": "Komisyondan çıkan metinde tek bir kalemi seçip paranın nereden gelip nereye gittiğini izleyin.",
-   "acilis": "Hane bütçesi benzetmesiyle açın: gelir, zorunlu giderler ve geriye kalan hareket alanı.",
-   "rakam": [
-    "2027 bütçe açığı ve faiz giderleri (bütçe kanun teklifinden teyit edin)",
-    "Faiz giderlerinin bütçedeki payı (yalnızca resmî metinden alın)"
-   ],
-   "dikkat": "Bütçeyi iyi ya da kötü diye etiketlemeyin; tercihleri ve bedellerini gösterin.",
-   "dunya": "",
-   "turkiye": "",
-   "atif": [],
-   "atif_gerekli": [
-    "2027 Merkezi Yönetim Bütçe Kanunu Teklifi gerekçesi",
+    "Hazine ve Maliye Bakanlığı Kasım 2026 nakit gerçekleşmeleri",
+    "2027 Merkezi Yönetim Bütçe Kanunu",
     "Orta Vadeli Program"
    ]
   },
   {
    "kategori": "Emek piyasası",
-   "baslik": "Ekim Ayı İşgücü Verisi: İşsizlik Oranı Neyi Saklıyor?",
-   "tez": "Manşet işsizlik oranı düşük kalırken geniş tanımlı atıl işgücü ve kayıt dışılık başka bir hikâye anlatabilir. Okura hangi göstergeyi neden izlemesi gerektiğini söylemek asıl katkıdır.",
-   "zaman": "30 Kasım işgücü verisiyle",
+   "baslik": "Asgari Ücret Masasında Türk-İş Yok: Pazarlık Kimin Adına Yapılıyor?",
+   "tez": "Asgari ücret komisyonu ilk toplantısını işçi konfederasyonu olmadan yaptı. Komisyonun yapısı ve asgari ücretin ücret dağılımındaki yeri, kararın kime ne ölçüde dokunacağını belirler.",
+   "zaman": "Salı günkü ikinci toplantı öncesi; 15 Aralık ücretli çalışan verisiyle",
    "gundem": [
     {
-     "tur": "tarih",
-     "metin": "İşgücü İstatistikleri (Ekim 2026)",
-     "tarih": "2026-11-30"
+     "tur": "haber",
+     "metin": "Asgari Ücret Tespit Komisyonu, TÜRK-İŞ’siz toplandı",
+     "kaynak": "Bianet",
+     "tarih": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS19odlAwMHVVV1VaeVJrQXNYbGhZXzNyekFnUlNUY1Q5WkliTHlGMk1PNEdRbDJPSFh3STM2dlhqbF9ZZ1ZNNTU0NnlRaXM0ME1JUWNxenlvQkNENEFWcElnR09vaGl0cXVfV2FNQXdVcnA3Y0xIeXM3azljVFhhaUlQYWJhMEZi?oc=5"
+    },
+    {
+     "tur": "haber",
+     "metin": "TÜRK-İŞ, 2027 için asgari ücret talebini 46 bin lira olarak açıkladı",
+     "kaynak": "Uzmanpara",
+     "tarih": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ3BzbXZNcHVjOHVzV0lJaXZnS1BOTnk4VDJKOWp1WkV0V3Bsa1FaSXlrSUxlNkdWNF9yNkZpODlud1FKaVY3UEItaXI0SC1XcHY2OUhmQV9tbGVXOVZkbEVQVlNfdUVraDdBT21wdzF6SXk3MTQtd2h6WFlpMkhoeUEyY0d2SVZ0aEd1a3ZoNnAtNFFSbDBaZDFMRHpFMVNTNW4waVVMRFZLX0JjS2FheGh2YzVhNTNGRzlR?oc=5"
+    },
+    {
+     "tur": "haber",
+     "metin": "Asgari ücret maratonunda gözler salı gününe çevrildi",
+     "kaynak": "Gazete Oksijen",
+     "tarih": "2026-12-12",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0d1ckdkemdyQkVTbTR4REhTdnZoeG1zWnNXeVBReWZEcTlKV2xxRGVRQXItODU5Q0RicnBLdFAxaXM3M1RhNjdoQnBVYk1NaWNDbENSX1MyNGhtSlZwZXVNbDFMNmw5R19EMFlDbFJ5UkRNV2MwRWNrYmlnVUhsSFU3WGhiR1JvVkltZzFwSnhSeVpsTkE3ag?oc=5"
     },
     {
      "tur": "tarih",
@@ -136,206 +123,146 @@
      "tarih": "2026-12-15"
     }
    ],
-   "kanca": "Veri açıklandığı sabah dört göstergeyi yan yana koyan kısa bir yazı.",
-   "acilis": "Okura 'İşsiz kimdir?' sorusunu sorup tanımın nasıl işlediğini adım adım gösterin.",
+   "kanca": "Ücretli çalışan verisi açıklandığı gün asgari ücrete yakın kazananların payını konuşun.",
+   "acilis": "Aynı artışın asgari ücretlinin, ondan biraz fazla kazananın ve işverenin bütçesinde nasıl farklı göründüğünü üç kısa örnekle açın.",
    "rakam": [
-    "Manşet işsizlik, geniş tanımlı atıl işgücü, istihdam oranı ve işgücüne katılım (açıklanmadan yazmayın, TÜİK bülteninden alın)"
+    "Türk-İş'in 2027 talebi: 46 bin lira (haber başlığından; konfederasyonun açıklamasından teyit edin)",
+    "Asgari ücrete yakın kazananların payı (TÜİK ücretli çalışan verisinden ya da SGK'dan alın)",
+    "Ekim işgücü verisinde istihdam ve işgücüne katılım oranı (TÜİK, 30 Kasım bülteni)"
    ],
-   "dikkat": "Aylık dalgalanmayı eğilim gibi sunmayın; mevsimsellikten arındırılmış seriyi kullanın.",
+   "dikkat": "Komisyonun karar tarihini ve rakamını tahmin etmeyin; sendika ve işveren taleplerini 'talep' olarak yazın.",
    "dunya": "",
    "turkiye": "",
-   "atif": [],
+   "atif": [
+    {
+     "baslik": "National and local wage setting in monopsonistic labour markets",
+     "kurum": "CEPR (VoxEU)",
+     "tur": "Yazı",
+     "yil": "2026",
+     "link": "https://cepr.org/voxeu/columns/national-and-local-wage-setting-monopsonistic-labour-markets"
+    }
+   ],
    "atif_gerekli": [
-    "TÜİK İşgücü İstatistikleri bülteni",
-    "ILO işsizlik tanımları"
+    "Asgari Ücret Tespit Komisyonu ve Çalışma Bakanlığı duyuruları",
+    "TÜİK Ücretli Çalışan İstatistikleri"
    ]
   },
   {
-   "kategori": "Emek piyasası",
-   "baslik": "Asgari Ücret Pazarlığından Önce Ücret Dağılımına Bakmak",
-   "tez": "Asgari ücret tartışması rakama sıkışır. Oysa kaç kişinin asgari ücrete yakın kazandığı ve ücret dağılımının nerede toplandığı, kararın etkisini belirler.",
-   "zaman": "Aralık, ücret görüşmeleri öncesi",
+   "kategori": "Demografi",
+   "baslik": "Ocak Emekli Zammı: Altı Aylık Enflasyon Formülü Neyi Telafi Ediyor?",
+   "tez": "Emekli aylığı artışı geçmiş enflasyona bağlı olduğu için alım gücünü ancak geriden yakalar. Formülün kimi koruduğu, en düşük aylık ve refah payı tartışmasıyla birlikte okunmalıdır.",
+   "zaman": "Aralık enflasyonu açıklanmadan önce",
    "gundem": [
     {
-     "tur": "tarih",
-     "metin": "Ücretli Çalışan İstatistikleri",
-     "tarih": "2026-12-15"
+     "tur": "haber",
+     "metin": "Ocak 2027 emekli zammı hesaplaması: En düşük emekli maaşı ne kadar olacak? 5 aylık fark kesinleşti, sıra refah payı formülünde",
+     "kaynak": "Yeni Şafak",
+     "tarih": "2026-12-13",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSmhRMnVUVHBOTHkwdGU2UXVOUFBCX2h2bE83a0hjWFhLVGE1d3pLSV8yWTdSaTRoNktOQ1FUeGR4UDJNbTA4a0V3VG5qYV9xbWZHbGtfc2F6ZXNWX0xCVVVpaklxc3dsMWhwNDFROHlTbklEdzV1LVhfS0JGanBmQkp1Y3loU3BLdS1tQjhETWtGSjd3VjV6aU5Ob3kzTVIwcVhMZnJLZW1pVmhKMHNRQlFJRXBzdjZIQnR5T05iSFYyZVY0QUJzSDdOYng2dGJfVk93VF9MSHFfTjBuWnpQbGl4QUMwWG5xd2hjVkQtSUh6X0VkdjlVOTVCR0pFemc?oc=5"
+    },
+    {
+     "tur": "haber",
+     "metin": "Bakan Mehmet Şimşek'ten emekli zammı açıklaması 2027: Emekli maaşı ne kadar olacak, seyyanen zam yapılacak mı?",
+     "kaynak": "Habertürk",
+     "tarih": "2026-12-12",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMkNTeDVFQTBjNTJDTHIwMUtvaW1rdVpsVGU5WDFXRkpScEJKaFFiVXJqMExETkxPb05FZVl3aDlFRlVtczdxUFdqamhLNGZsQWYtM0Y2cE84NEVvU25TcGtUTDIyaGEzb2szZHFCY1lqZ1R1dEFxYjBXeExiSnByUkZRTWZUVDhRYUtFc0ljTFlWX0luTWJLcFZiYS1zcW9FU202SUFoejJpcERBS2l3VDZOTllhZFlqb2ZQSGJTYUtoR0hOMEU1dWlPT2J1dzZlX3FabWFPSlhPZkdwclZzcQ?oc=5"
+    },
+    {
+     "tur": "haber",
+     "metin": "Kabine bugün toplanıyor: Asgari ücret ve emekli zammı masada!",
+     "kaynak": "CNBC-e",
+     "tarih": "2026-12-06",
+     "link": "https://www.cnbce.com/haberler/kabine-bugun-toplaniyor-asgari-ucret-ve-emekli-zammi-masada-h43403"
     }
    ],
-   "kanca": "Komisyon toplanmadan önce 'artış kime ne kadar değiyor' sorusuna veriyle girin.",
-   "acilis": "Aynı artışın ücret dağılımının farklı noktalarında farklı anlam taşıdığını bir örnekle açın.",
+   "kanca": "Beş ayı kesinleşmiş farkı alın, aralık verisinin hangi aralıkta artışı nereye götüreceğini senaryo olarak gösterin.",
+   "acilis": "Temmuzda aylık bağlanan bir emeklinin ocakta alacağı artışın hangi ayların fiyatlarını telafi ettiğini sorarak girin.",
    "rakam": [
-    "Asgari ücretle çalışanların payı (SGK ya da TÜİK verisinden teyit edin)",
-    "Reel ücretin geçen yıla göre değişimi (hesabı kendiniz yapın, yöntemi yazın)"
+    "Temmuz-Kasım birikimli TÜFE (TÜİK bültenlerinden kendiniz hesaplayın)",
+    "En düşük emekli aylığının mevcut tutarı (SGK ya da resmî açıklamadan alın)"
    ],
-   "dikkat": "Komisyonun toplantı tarihi bu kartta yok; resmî duyuruyu bekleyin, tarih uydurmayın.",
+   "dikkat": "Haberlerdeki 'kesinleşti' ifadesi yalnızca beş aylık farkı anlatır; nihai artış oranını aralık verisi gelmeden yazmayın.",
    "dunya": "",
    "turkiye": "",
    "atif": [],
    "atif_gerekli": [
-    "Çalışma ve Sosyal Güvenlik Bakanlığı asgari ücret duyuruları",
-    "SGK istatistik yıllığı"
-   ]
-  },
-  {
-   "kategori": "Dış ticaret ve döviz piyasası",
-   "baslik": "Ekim Dış Ticareti: İthalat Faturasını Ne Belirliyor?",
-   "tez": "Dış ticaret açığı tek sebeple açıklanmaz; enerji, altın ve ara malı ithalatı ayrı ayrı okunmalıdır. Bu ayrım olmadan açığın iyi ya da kötü olduğu söylenemez.",
-   "zaman": "30 Kasım dış ticaret verisiyle",
-   "gundem": [
-    {
-     "tur": "tarih",
-     "metin": "Dış Ticaret İstatistikleri (Ekim 2026)",
-     "tarih": "2026-11-30"
-    },
-    {
-     "tur": "haber",
-     "metin": "Türkiye ile Rusya arasında 100 milyar dolarlık ticaret hedefinde mutabakat",
-     "kaynak": "BloombergHT",
-     "tarih": "2026-11-27",
-     "link": "https://www.bloomberght.com/turkiye-ile-rusya-arasinda-100-milyar-dolarlik-ticaret-hedefinde-mutabakat-3795944"
-    },
-    {
-     "tur": "haber",
-     "metin": "İzmir'in iklim avantajı tekne ve yat ihracatını uçurdu",
-     "kaynak": "AA Ekonomi",
-     "tarih": "2026-11-28",
-     "link": "https://www.aa.com.tr/tr/ekonomi/izmirin-iklim-avantaji-tekne-ve-yat-ihracatini-ucurdu/4141239"
-    }
-   ],
-   "kanca": "Veri gelmeden bakılacak üç kalemi önceden söyleyin.",
-   "acilis": "Bir ürünün ihracatını ele alıp ithal girdisinin payını sorun.",
-   "rakam": [
-    "Ekim ihracat, ithalat ve dış ticaret açığı (açıklandıktan sonra TÜİK ya da Ticaret Bakanlığından)",
-    "Enerji ve altın hariç açık (hesabı kendiniz yapın)"
-   ],
-   "dikkat": "Rusya ile 100 milyar dolar hedefi niyet beyanıdır; gerçekleşmiş ticaretle karıştırmayın.",
-   "dunya": "",
-   "turkiye": "",
-   "atif": [],
-   "atif_gerekli": [
-    "TÜİK ve Ticaret Bakanlığı dış ticaret bültenleri",
-    "Türkiye-Rusya ticareti için uluslararası bir veri kaynağı"
-   ]
-  },
-  {
-   "kategori": "Dış ticaret ve döviz piyasası",
-   "baslik": "ABD'nin Yeni Tarife Önerileri Türkiye İhracatına Ne Yapar?",
-   "tez": "Tarife haberi çoğunlukla ABD içi enflasyon yönüyle okunuyor. Türkiye için asıl soru, hangi ürün gruplarının ve rakip ülkelerin etkilendiği ve ihracatçının göreli konumunun nasıl değiştiğidir.",
-   "zaman": "Bu hafta, öneriler netleşirken",
-   "gundem": [
-    {
-     "tur": "haber",
-     "metin": "ABD'nin yeni tarife önerileri ülkede enflasyon, küresel ticarette gerilim riskini artırıyor",
-     "kaynak": "AA Ekonomi",
-     "tarih": "2026-11-28",
-     "link": "https://www.aa.com.tr/tr/ekonomi/abdnin-yeni-tarife-onerileri-ulkede-enflasyon-kuresel-ticarette-gerilim-riskini-artiriyor/4141201"
-    },
-    {
-     "tur": "haber",
-     "metin": "Türk çoraplarının ihracat rotasında Avrupa ülkeleri ve ABD yer aldı",
-     "kaynak": "AA Ekonomi",
-     "tarih": "2026-11-28",
-     "link": "https://www.aa.com.tr/tr/ekonomi/turk-coraplarinin-ihracat-rotasinda-avrupa-ulkeleri-ve-abd-yer-aldi/4141195"
-    }
-   ],
-   "kanca": "Tarife listesini Türkiye'nin ABD'ye ihracat sepetiyle üst üste koyun.",
-   "acilis": "Bir tekstil ihracatçısının fiyat teklifini yeniden hesaplamasını anlatarak girin.",
-   "rakam": [
-    "Türkiye'nin ABD'ye ihracatında payı en yüksek ürün grupları (resmî veriden)",
-    "Önerilen tarife oranları (haberi ve resmî metni açıp yazın)"
-   ],
-   "dikkat": "Öneri ile yürürlüğe girmiş tarifeyi karıştırmayın.",
-   "dunya": "",
-   "turkiye": "",
-   "atif": [],
-   "atif_gerekli": [
-    "ABD ticaret temsilciliği ya da Beyaz Saray duyurusu",
-    "Uluslararası bir ticaret çalışması (WTO ya da OECD)"
-   ]
-  },
-  {
-   "kategori": "Dış ticaret ve döviz piyasası",
-   "baslik": "Dış Borç Verisi ve Fon Çıkışlarının Yavaşlaması",
-   "tez": "Dış borç stokunun büyüklüğünden çok vade yapısı ve kimin borçlandığı önemlidir. Finansal İstikrar Raporu'ndaki 'fon çıkışları yavaşladı' tespitiyle birlikte okunursa tablo tamamlanır.",
-   "zaman": "Bu hafta",
-   "gundem": [
-    {
-     "tur": "yayin",
-     "metin": "Türkiye Dış Borç İstatistikleri (2026 III. Çeyrek)",
-     "kaynak": "TCMB",
-     "tarih": "2026-11-20",
-     "link": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/odemeler+dengesi+ve+ilgili+istatistikler/dis+borc"
-    },
-    {
-     "tur": "haber",
-     "metin": "TCMB Finansal İstikrar Raporu: Bankacılık sermayesini korurken fon çıkışları yavaşladı",
-     "kaynak": "BloombergHT",
-     "tarih": "2026-11-27",
-     "link": "https://www.bloomberght.com/tcmb-finansal-istikrar-raporu-bankacilik-sermayesini-korurken-fon-cikislari-yavasladi-3795927"
-    }
-   ],
-   "kanca": "Dış borcu 'milyar dolar' diye değil, kısa vadeli payı ve rezervle ilişkisiyle anlatın.",
-   "acilis": "Büyüklüğü değil vadeyi sorun: önümüzdeki on iki ayda ne ödenecek?",
-   "rakam": [
-    "Toplam dış borç stoku ve kısa vadeli payı (TCMB tablosundan alın)",
-    "Kısa vadeli borcun rezervlere oranı (hesabı kendiniz yapın)"
-   ],
-   "dikkat": "Raporun cümlesini kendi yorumunuz gibi sunmayın; hangi cümlenin TCMB'ye ait olduğunu yazın.",
-   "dunya": "",
-   "turkiye": "",
-   "atif": [],
-   "atif_gerekli": [
-    "TCMB Finansal İstikrar Raporu",
-    "TCMB dış borç istatistikleri tablosu"
-   ]
-  },
-  {
-   "kategori": "Dış ticaret ve döviz piyasası",
-   "baslik": "İran Gazı 2032'ye Uzadı: Enerji Faturası Dış Dengeyi Nasıl Belirliyor?",
-   "tez": "Enerji ithalatı cari dengenin en oynak kalemlerinden biridir. Uzun vadeli doğal gaz anlaşması fiyat riskini nasıl dağıtıyor ve kime bağımlılık yaratıyor sorusu dış denge tartışmasının merkezindedir.",
-   "zaman": "Bu hafta",
-   "gundem": [
-    {
-     "tur": "haber",
-     "metin": "Türkiye, İran'la gaz anlaşmasını 2032'ye kadar uzattı",
-     "kaynak": "BloombergHT",
-     "tarih": "2026-11-27",
-     "link": "https://www.bloomberght.com/turkiye-iranla-gaz-anlasmasini-2032ye-kadar-uzatti-3795930"
-    },
-    {
-     "tur": "haber",
-     "metin": "Rusya'dan jet yakıtı ihracat yasağına uzatma",
-     "kaynak": "BloombergHT",
-     "tarih": "2026-11-27",
-     "link": "https://www.bloomberght.com/rusya-dan-jet-yakiti-ihracat-yasagina-uzatma-3795926"
-    }
-   ],
-   "kanca": "Enerji faturasını ihracat gelirleriyle yan yana koyun.",
-   "acilis": "Evin doğal gaz faturasından başlayıp ülke ölçeğine çıkın.",
-   "rakam": [
-    "Enerji ithalatı faturası ve cari açıktaki payı (resmî veriden)",
-    "Doğal gaz ithalatında İran ve Rusya payı (resmî kaynaktan teyit edin)"
-   ],
-   "dikkat": "Anlaşmanın fiyat ve miktar şartları haberde yoksa tahmin yürütmeyin.",
-   "dunya": "",
-   "turkiye": "",
-   "atif": [],
-   "atif_gerekli": [
-    "EPDK doğal gaz raporu",
-    "Uluslararası Enerji Ajansı doğal gaz raporu"
+    "SGK emekli aylığı artış mevzuatı (5510 sayılı Kanun, 55. madde)",
+    "TÜİK aylık TÜFE bültenleri"
    ]
   },
   {
    "kategori": "Kalkınma",
-   "baslik": "İl Bazında GSYH Açıklanırken: Bölgesel Eşitsizlik Kapanıyor mu?",
-   "tez": "Ulusal büyüme oranı iller arası farkı göstermez. Kişi başına gelirin illere göre dağılımı kalkınma politikasının nerede başarılı olduğunu söyler.",
-   "zaman": "9 Aralık il bazında GSYH öncesi",
+   "baslik": "Gelir Dağılımı ve Yoksulluk Verileri Gelirken: İş Bulmak Yoksulluktan Çıkarıyor mu?",
+   "tez": "Dünya Bankası yoksullukla mücadelede işi merkeze koyuyor. Türkiye'de çalışanlar arasındaki yoksulluk ve gelir dağılımı, bu tezin ne kadar geçerli olduğunu sınamak için iyi bir zemin.",
+   "zaman": "22 Aralık gelir dağılımı ve 29 Aralık yoksulluk verisiyle",
    "gundem": [
     {
      "tur": "tarih",
-     "metin": "İl Bazında Gayrisafi Yurt İçi Hasıla",
-     "tarih": "2026-12-09"
+     "metin": "Gelir Dağılımı İstatistikleri",
+     "tarih": "2026-12-22"
+    },
+    {
+     "tur": "tarih",
+     "metin": "Yoksulluk ve Yaşam Koşulları İstatistikleri",
+     "tarih": "2026-12-29"
+    },
+    {
+     "tur": "yayin",
+     "metin": "Poverty, Prosperity, and Planet Report 2026 : Jobs at the Center of Poverty Eradication",
+     "kaynak": "Dünya Bankası",
+     "tarih": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93MWdIYWI4dThoaEpaR1ExenVFSlV3VDFaTVVQTmI2MndUaVlJOTBDdHRTbnBLZGJUdVdLQmJqb01XMXVBYVJISHRaTTdtU1AzWURKaldXTmNEalpmbDJzUVA4RlB4T3NxdDA0SnpFZ05lSkhE?oc=5"
+    },
+    {
+     "tur": "haber",
+     "metin": "Sendikalar ve muhalefetten Ankara'da yoksulluk ve demokrasi mitingi",
+     "kaynak": "Euronews.com",
+     "tarih": "2026-12-13",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQm1FRHQwUmZIYmZGbHh1Y250dkJnVldlUG5iemtlUWRRRDZKaWkwa2N3Tk4weUJwRXNXVHBPNTRzeENnWERQU0JmemJtWm9XZXdlS2ZPWkQxbFV0QUhkWlFIVjQ2ZUN5RmdZRlJON3llVGlfWjJ0anp3TERvbzFMNzZnalFSMWZRNWlUZG5OMHBwTWF2TDhTTEpQcWc4UGx5YlJF?oc=5"
+    }
+   ],
+   "kanca": "İki veri arasındaki bir haftada önce gelir payları, sonra yoksulluk oranı üzerine iki bölümlü bir yazı.",
+   "acilis": "Tam zamanlı çalıştığı hâlde yoksulluk sınırının altında kalan bir haneyi tarif ederek başlayın.",
+   "rakam": [
+    "Gini katsayısı ve en zengin ile en yoksul %20'nin gelir payı (22 Aralıkta TÜİK'ten)",
+    "Göreli yoksulluk oranı ve çalışanlar arasındaki yoksulluk (29 Aralıkta TÜİK'ten)"
+   ],
+   "dikkat": "Gelir dağılımı verisi bir önceki yılın gelirine dayanır; güncel durum gibi sunmayın.",
+   "dunya": "",
+   "turkiye": "",
+   "atif": [
+    {
+     "baslik": "Poverty, Prosperity, and Planet Report 2026: Jobs at the Center of Poverty Eradication",
+     "kurum": "Dünya Bankası",
+     "tur": "Rapor",
+     "yil": "2026",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93MWdIYWI4dThoaEpaR1ExenVFSlV3VDFaTVVQTmI2MndUaVlJOTBDdHRTbnBLZGJUdVdLQmJqb01XMXVBYVJISHRaTTdtU1AzWURKaldXTmNEalpmbDJzUVA4RlB4T3NxdDA0SnpFZ05lSkhE?oc=5"
+    }
+   ],
+   "atif_gerekli": [
+    "TÜİK Gelir ve Yaşam Koşulları Araştırması bültenleri",
+    "Çalışan yoksulluğu üzerine bir akademik çalışma"
+   ]
+  },
+  {
+   "kategori": "Kalkınma",
+   "baslik": "İl Bazında Gelir Açıklandı: İhracatçı İller Zenginleşiyor mu?",
+   "tez": "Ticaret Bakanlığı 32 ilin bir milyar doların üzerinde ihracat yaptığını söylüyor. İl bazında kişi başına gelirle yan yana konduğunda, ihracatın bölgesel farkları kapatıp kapatmadığı görülebilir.",
+   "zaman": "Bu hafta",
+   "gundem": [
+    {
+     "tur": "yayin",
+     "metin": "İl Bazında Gayrisafi Yurt İçi Hasıla (2025)",
+     "kaynak": "TÜİK",
+     "tarih": "2026-12-09",
+     "link": "https://data.tuik.gov.tr/Bulten/Index?p=İl-Bazında-Gayrisafi-Yurt-İçi-Hasıla-2025-58162&dil=1"
+    },
+    {
+     "tur": "haber",
+     "metin": "Bakan Bolat: Bu yıl 32 ilimiz 1 milyar doların üzerinde ihracat yaptı",
+     "kaynak": "Hürriyet Gündem",
+     "tarih": "2026-12-11",
+     "link": "https://www.hurriyet.com.tr/gundem/bakan-bolat-bu-yil-32-ilimiz-1-milyar-dolarin-uzerinde-ihracat-yapmistir-43411042"
     },
     {
      "tur": "tarih",
@@ -343,177 +270,329 @@
      "tarih": "2026-12-16"
     }
    ],
-   "kanca": "Veri günü en yüksek ve en düşük gelirli beş ili karşılaştıran bir yazı.",
-   "acilis": "Okura kendi ilinin sırasını sorun, sonra nedenini açın.",
+   "kanca": "Bir milyar dolar eşiğini aşan illeri kişi başına gelir sıralamasıyla karşılaştıran bir tablo.",
+   "acilis": "İhracatta ilk ona giren ama kişi başına gelirde geride kalan bir ili örnek alarak girin.",
    "rakam": [
-    "İl bazında kişi başına GSYH, en yüksek ve en düşük il (açıklandıktan sonra TÜİK'ten)"
+    "İl bazında kişi başına GSYH, en yüksek ve en düşük iller (TÜİK 2025 bülteninden alın)",
+    "İllere göre ihracat (Ticaret Bakanlığı ya da TİM verisinden alın)"
    ],
-   "dikkat": "İl verisi gecikmeyle gelir; güncel durum gibi sunmayın.",
+   "dikkat": "İhracat kayıtları firmanın merkezinin bulunduğu ile yazılır; üretimin yapıldığı il olmayabilir.",
    "dunya": "",
    "turkiye": "",
    "atif": [],
    "atif_gerekli": [
-    "TÜİK il bazında GSYH bülteni",
-    "Bölgesel kalkınma üzerine bir akademik çalışma"
+    "TÜİK İl Bazında GSYH 2025 bülteni",
+    "Ticaret Bakanlığı il bazında ihracat verisi"
    ]
   },
   {
    "kategori": "Kalkınma",
-   "baslik": "Konut Satışları ve İnşaat Maliyetleri: Fiyat Kiraya Nasıl Yansıyor?",
-   "tez": "Konut fiyatını iten güç maliyetten çok talep ve finansmana bağlı olabilir. İnşaat maliyet endeksi ile satış istatistiklerini yan yana okumak bu ayrımı görünür kılar.",
-   "zaman": "9 ve 17 Aralık veri günleri",
+   "baslik": "Konut Satışları ve İnşaat Maliyeti: Kira Kimin Cebine Gidiyor?",
+   "tez": "Konut fiyatını iten güç maliyetten çok talep ve finansmana bağlı olabilir. İnşaat maliyeti ile satış verisini birlikte okumak bu ayrımı görünür kılar.",
+   "zaman": "17 Aralık konut satış verisiyle",
    "gundem": [
     {
-     "tur": "tarih",
-     "metin": "İnşaat Maliyet Endeksi",
-     "tarih": "2026-12-09"
+     "tur": "yayin",
+     "metin": "İnşaat Maliyet Endeksi (Ekim 2026)",
+     "kaynak": "TÜİK",
+     "tarih": "2026-12-09",
+     "link": "https://data.tuik.gov.tr/Bulten/Index?p=İnşaat-Maliyet-Endeksi-Ekim-2026-58207&dil=1"
     },
     {
      "tur": "tarih",
      "metin": "Konut ve İş Yeri Satış İstatistikleri",
      "tarih": "2026-12-17"
+    },
+    {
+     "tur": "yayin",
+     "metin": "Who profits from the housing crisis?",
+     "kaynak": "New Economics Foundation",
+     "tarih": "2026-12-03",
+     "link": "https://neweconomics.org/2026/12/who-profits-from-the-housing-crisis"
     }
    ],
-   "kanca": "Maliyet artışı ile satış fiyatı artışını aynı grafikte karşılaştırın.",
+   "kanca": "Maliyet artışı ile satış ve kira artışını aynı grafikte karşılaştırın.",
    "acilis": "Kiracı ile ev sahibinin aynı verinin iki ucunda durduğunu anlatarak girin.",
    "rakam": [
-    "İnşaat maliyet endeksinin yıllık değişimi ve aylık konut satışları (açıklandıktan sonra TÜİK'ten)"
+    "İnşaat maliyet endeksinin yıllık değişimi (TÜİK Ekim bülteninden)",
+    "Kasım konut satışları ve ipotekli satış payı (17 Aralıkta TÜİK'ten)"
    ],
    "dikkat": "Konut fiyatı için tek endeks kullanmayın; hangisini seçtiğinizi yazın.",
    "dunya": "",
    "turkiye": "",
-   "atif": [],
+   "atif": [
+    {
+     "baslik": "Who profits from the housing crisis?",
+     "kurum": "New Economics Foundation",
+     "tur": "Yazı",
+     "yil": "2026",
+     "link": "https://neweconomics.org/2026/12/who-profits-from-the-housing-crisis"
+    }
+   ],
    "atif_gerekli": [
-    "TÜİK Konut Birim Fiyatları Endeksi",
+    "TÜİK Konut ve İş Yeri Satış İstatistikleri",
     "TCMB Konut Fiyat Endeksi"
    ]
   },
   {
-   "kategori": "Yapay zekâ ve teknoloji",
-   "baslik": "Yapay Zekâ Zaman Kazandırıyor, Kazanç Kime Gidiyor?",
-   "tez": "Çalışanların yapay zekâ kullanımı yaygınlaştıkça asıl soru verimlilik kazancının ücrete mi, kâra mı, yoksa kısalan çalışma süresine mi yansıyacağıdır.",
-   "zaman": "Bu hafta",
+   "kategori": "Dış ticaret ve döviz piyasası",
+   "baslik": "Rezervler 140 Milyar Doları Aştı: Brüt Rakam Neyi Göstermez?",
+   "tez": "Üç haftalık düşüşün ardından gelen artış manşete taşındı. Rezervin ne kadar sağlam olduğunu söylemek için brüt rakamdan çok net rezerv, swap hariç rezerv ve kısa vadeli borca oranı önemlidir.",
+   "zaman": "Bu hafta, perşembe günkü haftalık veriyle",
    "gundem": [
     {
      "tur": "haber",
-     "metin": "AMB: Avrupalı çalışanların yapay zeka kullanımı ABD ile aynı seviyede",
-     "kaynak": "BloombergHT",
-     "tarih": "2026-11-27",
-     "link": "https://www.bloomberght.com/amb-avrupali-calisanlarin-yapay-zeka-kullanimi-abd-ile-ayni-seviyede-3795952"
+     "metin": "Merkez Bankası rezervleri 140,2 milyar dolar oldu",
+     "kaynak": "Gazete Oksijen",
+     "tarih": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUZfeFE4QXlsSnExWUVSMndtbnhjZGxpd3pvaFpFSi1KOFozVkpRbm5NUE5tYUJQMkdxSDdaYWNOa3dKdHF4Vlg3LTdWeHM4OWxkNW5PSmpneFkyV3RTcnJuS1RNTFcxVlBiM25qZWVvTU1LVzVfSnpWUVFyb0kyQkFoWU1qQzQ3NjdQdndVQ2xwQ2ZC?oc=5"
     },
     {
      "tur": "haber",
-     "metin": "Yapay zeka çalışanlara zaman kazandırıyor, peki şirketler ne kazanıyor? “Latte verimliliği” tartışması büyüyor…",
-     "kaynak": "Marketing Türkiye",
-     "tarih": "2026-11-28",
-     "link": "https://www.marketingturkiye.com.tr/haberler/yapay-zeka-calisanlara-zaman-kazandiriyor-peki-sirketler-ne-kazaniyor-latte-verimliligi-tartismasi-buyuyor/"
+     "metin": "Merkez Bankası rezervleri üç haftalık düşüşün ardından yükseldi",
+     "kaynak": "T24",
+     "tarih": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbms0RVRzQjFEN1pxYmxsOHd2cXBiUjhfTHJ2RFNVQ1lZWi1TVzRNYWJrQnNGZlVQek85b0RDNk00djJCSURPUUxvM1VCdUdUa29DdnpIRmdNbk5rMU5CbnVoeVRJTUJuUThnVmkxTnRhS1Z3Ul9JNU42Zy00R212bVVWdmZEY25ZTElJRWNocnpHNzQ2UkdValJNLXdINFE?oc=5"
+    },
+    {
+     "tur": "haber",
+     "metin": "New York Fed rezerv alımlarına yeniden başlıyor",
+     "kaynak": "BloombergHT",
+     "tarih": "2026-12-12",
+     "link": "https://www.bloomberght.com/new-york-fed-rezerv-alimlarina-yeniden-basliyor-3797527"
     }
    ],
-   "kanca": "Kazanılan zamanın nereye gittiğini soran bir emek iktisadı yazısı.",
-   "acilis": "Bir çalışanın günde kazandığı yarım saatin kime ait olduğunu sorarak başlayın.",
+   "kanca": "Brüt, net ve swap hariç net rezervi aynı tabloda göstererek 'hangi rezerv?' sorusunu sorun.",
+   "acilis": "Bir hanenin banka hesabındaki para ile borç alınarak tutulan paranın aynı şey olmadığını anlatarak girin.",
    "rakam": [
-    "AMB çalışmasındaki kullanım oranları (haberi ve kaynak raporu açıp yazın)",
-    "Türkiye'de yapay zekâ kullanan işyeri payı (resmî kaynaktan teyit edin)"
+    "Brüt rezerv: 140,2 milyar dolar (haber başlığından; TCMB haftalık vaziyetinden teyit edin)",
+    "Swap hariç net rezerv (TCMB verisinden kendiniz hesaplayın, yöntemi yazın)"
    ],
-   "dikkat": "Yapay zekânın istihdamı azaltacağı ya da artıracağı yönünde kesin hüküm vermeyin.",
+   "dikkat": "Haftalık rezerv değişimine altın fiyatı da etki eder; her artışı döviz alımı gibi sunmayın.",
    "dunya": "",
    "turkiye": "",
    "atif": [],
    "atif_gerekli": [
-    "AMB çalışmasının kendisi",
-    "Yapay zekâ ve ücretler üzerine bir akademik çalışma"
+    "TCMB Uluslararası Rezervler ve Döviz Likiditesi tablosu",
+    "TCMB analitik bilanço"
    ]
   },
   {
-   "kategori": "Gençlik ve eğitim",
-   "baslik": "Çocukların Bilişim Kullanımı ve Eğitim Harcamasının Yükü",
-   "tez": "Çocukların dijital kullanımı ile hanelerin eğitim harcaması aynı hanenin iki bütçe baskısıdır. Erişim eşitsizliği eğitimde fırsat eşitliğini de belirler.",
-   "zaman": "7 Aralık eğitim harcamaları verisiyle",
+   "kategori": "Dış ticaret ve döviz piyasası",
+   "baslik": "İhracatta Hacim mi Arttı, Fiyat mı? Dış Ticaret Endeksleriyle Okumak",
+   "tez": "İhracatın dolar cinsinden artışı, satılan malın miktarındaki artışla aynı şey değildir. Birim değer ve miktar endeksleri ayrıştırıldığında rekabet gücü tartışması başka bir yere oturur.",
+   "zaman": "31 Aralık Kasım dış ticaret verisi öncesi",
    "gundem": [
     {
      "tur": "yayin",
-     "metin": "TÜİK: Çocuklarda Bilişim Teknolojileri Kullanım Araştırması (2026)",
+     "metin": "Dış Ticaret Endeksleri (Ekim 2026)",
      "kaynak": "TÜİK",
-     "tarih": "2026-11-20",
-     "link": "https://data.tuik.gov.tr/Bulten/Index?p=Çocuklarda-Bilişim-Teknolojileri-Kullanım-Araştırması-2026-58136&dil=1"
+     "tarih": "2026-12-10",
+     "link": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-Endeksleri-Ekim-2026-58248&dil=1"
     },
     {
      "tur": "tarih",
-     "metin": "Eğitim Harcamaları İstatistikleri",
-     "tarih": "2026-12-07"
+     "metin": "Dış Ticaret İstatistikleri",
+     "tarih": "2026-12-31"
+    },
+    {
+     "tur": "haber",
+     "metin": "ABD, bazı kritik kuantum ve yarı iletken teknolojilerine ihracat lisansı zorunluluğu getirecek",
+     "kaynak": "AA Ekonomi",
+     "tarih": "2026-12-12",
+     "link": "https://www.aa.com.tr/tr/ekonomi/abd-bazi-kritik-kuantum-ve-yari-iletken-teknolojilerine-ihracat-lisansi-zorunlulugu-getirecek/4156367"
     }
    ],
-   "kanca": "İki veriyi birlikte okuyup hane bütçesinde eğitim ve cihaz harcamasını konuşun.",
-   "acilis": "Bir çocuğun ödevi için ihtiyaç duyduğu cihaz ve bağlantıyı sorarak girin.",
+   "kanca": "Ekim endekslerinde ihracat miktarı ile birim değerini ayrı ayrı gösterip dış ticaret hadlerini yorumlayın.",
+   "acilis": "Aynı sayıda tişört satıp daha fazla dolar kazanan bir ihracatçı ile daha çok tişört satıp aynı doları kazanan bir başkasını karşılaştırarak girin.",
    "rakam": [
-    "Çocukların internet ve cihaz kullanım oranları (TÜİK bülteninden alın)",
-    "Hanehalkı eğitim harcamasının payı (7 Aralıkta TÜİK'ten)"
+    "İhracat ve ithalat miktar ve birim değer endekslerinin yıllık değişimi (TÜİK Ekim bülteninden)",
+    "Dış ticaret hadleri (aynı bültenden)"
    ],
-   "dikkat": "Ekran süresi konusunda değer yargısı yerine ölçülen kullanımı aktarın.",
+   "dikkat": "ABD'nin ihracat lisansı kararı Türkiye ihracatını doğrudan hedeflemiyor; etkisini kanıtsız büyütmeyin.",
    "dunya": "",
    "turkiye": "",
    "atif": [],
    "atif_gerekli": [
-    "TÜİK araştırma bülteni",
-    "Dijital eşitsizlik üzerine bir kurum raporu"
+    "TÜİK Dış Ticaret Endeksleri bülteni",
+    "Ticaret Bakanlığı Kasım dış ticaret verisi"
    ]
   },
   {
    "kategori": "Sağlık",
-   "baslik": "Sağlık Harcamaları Açıklanırken: Cepten Ödeme Ne Kadar?",
-   "tez": "Sağlık harcamasının GSYH içindeki payı kadar, ne kadarının hanenin cebinden çıktığı önemlidir. Kamu bütçesi ile hane bütçesi arasındaki bu pay erişim eşitsizliğini gösterir.",
-   "zaman": "8 Aralık sağlık harcamaları verisiyle",
+   "baslik": "Sağlık Harcaması %45 Arttı: Cepten Ödenen Pay Ne Anlatıyor?",
+   "tez": "Sağlık harcamasının GSYH'ye oranı az değişirken hanelerin cebinden yaptığı harcama ve özel harcama toplamdan daha hızlı büyüdü. Bu, kamu sağlık sisteminin kapsamı ve erişim hakkında bir şey söylüyor.",
+   "zaman": "Bu hafta, veri yeniyken",
    "gundem": [
     {
-     "tur": "tarih",
-     "metin": "Sağlık Harcamaları İstatistikleri",
-     "tarih": "2026-12-08"
+     "tur": "yayin",
+     "metin": "Sağlık Harcamaları İstatistikleri (2025)",
+     "kaynak": "TÜİK",
+     "tarih": "2026-12-08",
+     "link": "https://data.tuik.gov.tr/Bulten/Index?p=Sağlık-Harcamaları-İstatistikleri-2025-58148&dil=1"
     },
     {
      "tur": "haber",
-     "metin": "Sağlık Bakanlığı’ndan teknolojik müdahale... Obeziteye ‘ritmik’ uyarı",
+     "metin": "Türkiye'de sağlık harcamaları 2025'te 3 trilyon 422 milyar lirayı geçti",
+     "kaynak": "AA Ekonomi",
+     "tarih": "2026-12-08",
+     "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-saglik-harcamalari-2025te-3-trilyon-422-milyar-lirayi-gecti/4151367"
+    },
+    {
+     "tur": "haber",
+     "metin": "Bakan Memişoğlu: Sigara bırakma polikliniklerimizde tüm zamanların rekoruna ulaştık",
      "kaynak": "Hürriyet Gündem",
-     "tarih": "2026-11-28",
-     "link": "https://www.hurriyet.com.tr/gundem/saglik-bakanligindan-teknolojik-mudahale-obeziteye-ritmik-uyari-43393865"
+     "tarih": "2026-12-13",
+     "link": "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-sigarayi-birakmak-isteyen-vatandasimizin-yanindayiz-43413185"
     }
    ],
-   "kanca": "Veri günü kamu ve özel harcama payını gösteren bir açıklayıcı yazı.",
-   "acilis": "Bir hanenin eczane ve muayene harcamasını sorarak ülke düzeyine geçin.",
+   "kanca": "Kamu, özel ve cepten harcamanın büyüme hızlarını yan yana koyun.",
+   "acilis": "Bir hanenin eczane ve özel muayene harcamasını sorarak ülke düzeyine geçin.",
    "rakam": [
-    "Toplam sağlık harcamasının GSYH'ye oranı ve cepten ödeme payı (8 Aralıkta TÜİK'ten)"
+    "2025 toplam sağlık harcaması 3 trilyon 422 milyar lira, yıllık artış %45,1; GSYH'ye oranı %5,4 (TÜİK, AA haberi)",
+    "Genel devletin payı %74,1 (artış %41,3), özel sektörün payı %25,9 (artış %57)",
+    "Cepten sağlık harcaması 676,7 milyar lira, toplam içindeki payı %19,8 (artış %53)"
    ],
-   "dikkat": "Obezite haberi ana konu değil, yalnızca bağlam.",
+   "dikkat": "Nominal artışı reel artış gibi sunmayın; aynı dönemin enflasyonunu yanına yazın.",
    "dunya": "",
    "turkiye": "",
    "atif": [],
    "atif_gerekli": [
-    "TÜİK sağlık harcamaları bülteni",
-    "OECD sağlık göstergeleri"
+    "TÜİK Sağlık Harcamaları İstatistikleri 2025 bülteni",
+    "OECD Health Statistics (cepten ödeme karşılaştırması)"
+   ]
+  },
+  {
+   "kategori": "Gençlik ve eğitim",
+   "baslik": "Eğitim Harcaması Arttı, GSYH'deki Payı Geriledi: Devlet Eğitime Ne Kadar Ayırıyor?",
+   "tez": "Eğitim harcaması nominal olarak hızla büyürken hem toplam harcamanın hem de devletin eğitim harcamasının GSYH'ye oranı geriledi. Harcamanın ne kadarını hanelerin üstlendiği, fırsat eşitliği tartışmasını doğrudan ilgilendirir.",
+   "zaman": "Bu hafta",
+   "gundem": [
+    {
+     "tur": "yayin",
+     "metin": "Eğitim Harcamaları İstatistikleri (2025)",
+     "kaynak": "TÜİK",
+     "tarih": "2026-12-07",
+     "link": "https://data.tuik.gov.tr/Bulten/Index?p=Eğitim-Harcamaları-İstatistikleri-2025-58306&dil=1"
+    },
+    {
+     "tur": "haber",
+     "metin": "Türkiye'de 2025'te eğitim harcamaları 3 trilyon lirayı geçti",
+     "kaynak": "AA Ekonomi",
+     "tarih": "2026-12-07",
+     "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-2025te-egitim-harcamalari-3-trilyon-lirayi-gecti/4150080"
+    },
+    {
+     "tur": "yayin",
+     "metin": "The 16-19 Cliff Edge: What happens to young people when the Pupil Premium ends?",
+     "kaynak": "Learning and Work Institute",
+     "tarih": "2026-12-09",
+     "link": "https://learningandwork.org.uk/the-16-19-cliff-edge-what-happens-to-young-people-when-the-pupil-premium-ends/"
+    }
+   ],
+   "kanca": "Devletin eğitim harcamasının GSYH'ye oranındaki düşüşü OECD ortalamasıyla karşılaştırın.",
+   "acilis": "Bir ailenin dershane, özel okul ve kurs harcamasını sorarak devletin geri çekildiği alanı gösterin.",
+   "rakam": [
+    "2025 eğitim harcaması 3 trilyon 57 milyar lira, yıllık artış %38,9 (TÜİK, AA haberi)",
+    "Eğitim harcamasının GSYH'ye oranı %4,9'dan %4,8'e, devletin eğitim harcamasının oranı %4'ten %3,8'e indi",
+    "Hanehalkının finansman payı (haberde yok; TÜİK bülteninden alın)"
+   ],
+   "dikkat": "Haberdeki %46,7 ve %30 oranlarının neyin payı olduğunu TÜİK bülteninden kontrol edin; öğrenci payı gibi sunmayın.",
+   "dunya": "",
+   "turkiye": "",
+   "atif": [],
+   "atif_gerekli": [
+    "TÜİK Eğitim Harcamaları İstatistikleri 2025 bülteni",
+    "OECD Education at a Glance"
+   ]
+  },
+  {
+   "kategori": "Yapay zekâ ve teknoloji",
+   "baslik": "Yerli Dil Modeli BİLGE: Kamu Yapay Zekâ Yatırımı Neyi Satın Alır?",
+   "tez": "TÜBİTAK'ın modeli kullanıma açıldı. Ekonomist için soru, kamu kaynağıyla geliştirilen bir modelin hangi piyasa eksikliğini kapattığı ve küçük ölçekli modellerin gelişmekte olan ülkeler için ne kadar mantıklı olduğudur.",
+   "zaman": "Bu hafta",
+   "gundem": [
+    {
+     "tur": "haber",
+     "metin": "Türkiye’nin Yerli Yapay Zeka Modeli BİLGE Kullanıma Sunuldu",
+     "kaynak": "Para Analiz",
+     "tarih": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3hBNWpidXFoNDdBVkNKTDNkTm5iZERwQzAtUkhpNk13ZzBNTGgta1NoaEFpeV9Pa1VmaGtydXFFeDBqRWZIamlmYktVeGZZUEpWdVBxN2tkXzBvSjNCUm5PNV9SVnROeGszOUxEUXNwNHRkNUJnOUlOSlN4REM3Vllya1dhRnNOSGFrTV9yWDZDdE9qd2N0R0M2QQ?oc=5"
+    },
+    {
+     "tur": "yayin",
+     "metin": "The tradeoffs of small AI for development",
+     "kaynak": "Dünya Bankası",
+     "tarih": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelU3bGstbm9BRS03bmpsMVNSenZPS0dPdTNTX1dkWXNmWTlsYzN0cUZka2U5RS1mZVdKclNSeVlTVnBxbU1yeG15WjJMNXdnSWV1QlBfc21XMzhEcTlHSGVwRHJKRmU2dGgtX2VUTmEyYXFXS1lHRnJSczU4Tm8zUHRZRVFpQkVY?oc=5"
+    },
+    {
+     "tur": "yayin",
+     "metin": "Americans’ Views of AI Turned More Negative in 2026",
+     "kaynak": "Pew Research Center",
+     "tarih": "2026-12-09",
+     "link": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+    }
+   ],
+   "kanca": "Dünya Bankası'nın küçük modeller yazısındaki maliyet ve fayda ölçütlerini BİLGE'ye uygulayın.",
+   "acilis": "Bir belediyenin ya da bakanlığın yabancı bir model yerine yerli modeli seçerken neyi kazanıp neyi kaybettiğini sorarak girin.",
+   "rakam": [
+    "Modelin ölçeği ve geliştirme maliyeti (TÜBİTAK açıklamasından teyit edin; haber kaynaklarında bu bilgi doğrulanamadı)"
+   ],
+   "dikkat": "Model hakkında teknik iddiaları yalnızca TÜBİTAK'ın kendi açıklamasından aktarın; başka modellerle performans karşılaştırması yapmayın.",
+   "dunya": "",
+   "turkiye": "",
+   "atif": [
+    {
+     "baslik": "The tradeoffs of small AI for development",
+     "kurum": "Dünya Bankası",
+     "tur": "Yazı",
+     "yil": "2026",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelU3bGstbm9BRS03bmpsMVNSenZPS0dPdTNTX1dkWXNmWTlsYzN0cUZka2U5RS1mZVdKclNSeVlTVnBxbU1yeG15WjJMNXdnSWV1QlBfc21XMzhEcTlHSGVwRHJKRmU2dGgtX2VUTmEyYXFXS1lHRnJSczU4Tm8zUHRZRVFpQkVY?oc=5"
+    },
+    {
+     "baslik": "Americans' Views of AI Turned More Negative in 2026",
+     "kurum": "Pew Research Center",
+     "tur": "Araştırma",
+     "yil": "2026",
+     "link": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+    }
+   ],
+   "atif_gerekli": [
+    "TÜBİTAK'ın BİLGE duyurusu"
    ]
   },
   {
    "kategori": "Toplum ve aile",
    "baslik": "Sosyal Koruma Harcaması Kime Ulaşıyor?",
-   "tez": "Sosyal koruma harcamasının büyüklüğü kadar, hangi risk grubuna (yaşlılık, hastalık, işsizlik, aile ve çocuk) gittiği önemlidir.",
+   "tez": "Sosyal koruma harcamasının büyüklüğü kadar hangi risk grubuna (yaşlılık, hastalık, işsizlik, aile ve çocuk) gittiği önemlidir. Aile Bakanlığının personel artışı, hizmet kapasitesi sorusunu da gündeme getiriyor.",
    "zaman": "18 Aralık sosyal koruma verisiyle",
    "gundem": [
     {
      "tur": "tarih",
      "metin": "Sosyal Koruma İstatistikleri",
      "tarih": "2026-12-18"
+    },
+    {
+     "tur": "haber",
+     "metin": "Aile ve Sosyal Hizmetler Bakanlığı 2027’de 7 bin personel alacak",
+     "kaynak": "T24",
+     "tarih": "2026-12-13",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0RxUjdUQlA1bWExcWxiWmNjRnZFMlRFYmdOTHFpN0F3a2VtTUlxQlZaaVZSMmZSVk9vYkRJM3pBRDZSdTEteExNRmZMdmFDRGt4MEk3R2J3MnlnU1otblNKcWJYdDhwLWxLRXFaZldBUVd2OTNBSzZUZGg3M2ZVN1p5N2xMM01tVmVfT3dJX1BWeUw3RE8xcTVLY2JCQQ?oc=5"
     }
    ],
-   "kanca": "Harcamanın risk gruplarına dağılımını gösteren tek grafik temelli bir yazı.",
-   "acilis": "Yaşlılık ve çocuk için ayrılan payı karşılaştırıp 'Bu tercih kimin?' diye sorun.",
+   "kanca": "Harcamanın risk gruplarına dağılımını gösteren tek grafiğe dayalı bir yazı.",
+   "acilis": "Yaşlılığa ve çocuğa ayrılan payı karşılaştırıp 'Bu tercih kimin?' diye sorun.",
    "rakam": [
-    "Sosyal koruma harcamasının GSYH payı ve işlevlere dağılımı (18 Aralıkta TÜİK'ten)"
+    "Sosyal koruma harcamasının GSYH payı ve işlevlere dağılımı (18 Aralıkta TÜİK'ten)",
+    "Bakanlığın 7 bin personel alımı (haberden; resmî duyurudan teyit edin)"
    ],
-   "dikkat": "Bakanlık açıklamasını istatistikle karıştırmayın.",
+   "dikkat": "Bakanlık açıklamasını istatistikle karıştırmayın; personel alımı harcama verisinde ayrıca görünmez.",
    "dunya": "",
    "turkiye": "",
    "atif": [],
    "atif_gerekli": [
-    "TÜİK sosyal koruma bülteni",
+    "TÜİK Sosyal Koruma İstatistikleri bülteni",
     "Eurostat ESSPROS karşılaştırması"
    ]
   }
