@@ -1,6 +1,7 @@
-"""Uluslararası kuruluş yayınları (IMF, ILO, Dünya Bankası, Deloitte): data/gundem.db içindeki `kurulus` tablosuna yazar.
+"""Uluslararası kuruluş yayınları (IMF, ILO, Dünya Bankası, BIS, Deloitte): data/gundem.db içindeki `kurulus` tablosuna yazar.
 
-Think-tank'lerden ayrı tutulur. Çalışan resmî RSS beslemesi olmadığı için üç kuruluş farklı yoldan alınır:
+Araştırma kurumlarından ayrı tutulur:
+- BIS: yıllık ekonomi raporunun resmî RSS beslemesi.
 - ILO: ilo.org/publications sayfasındaki tarihli yayın kartları ayrıştırılır (sayfa düzeni değişirse bozulabilir).
 - IMF: imf.org botlara kapalı (403). Google Haberler'in `site:imf.org` aramalarından, yayın serilerine göre alınır.
 - Deloitte: çalışan RSS yok; Google Haberler `site:deloitte.com` aramalarından alınır.
@@ -26,7 +27,7 @@ ANA_RAPOR = (r"world economic outlook|global financial stability report|fiscal m
              r"external sector report|global economic prospects|world development report|poverty,? prosperity,? and planet|"
              r"world employment and social outlook|employment and social trends|global employment trends|"
              r"global wage report|world social protection report|human capital trends|gen z and millennial survey|"
-             r"global impact report")
+             r"global impact report|commodity markets outlook|bis annual economic report")
 
 IMF_ARAMALAR = [
     "World Economic Outlook", "Global Financial Stability Report", "Fiscal Monitor", "Regional Economic Outlook",
@@ -38,7 +39,7 @@ DELOITTE_ARAMALAR = [
 ]
 WB_ARAMALAR = [
     "report", "Global Economic Prospects", "Poverty Prosperity Planet", "policy research working paper",
-    "jobs", "Business Ready", "World Development Report", "blog", "trade", "tariffs", "labor market",
+    "Commodity Markets Outlook", "World Development Report", "Turkiye", "trade", "labor market",
 ]
 
 # Deloitte sitesi çoğunlukla iş ilanı ve hizmet sayfası içerir; yalnızca rapor/araştırma türü başlıklar alınır
@@ -63,8 +64,16 @@ GURULTU = re.compile(
     r"architect|director|associate|intern|auditor)|(senior|lead|principal) (consultant|manager|analyst|engineer|"
     r"specialist|developer|architect)|press briefing|roundtable|transcript|^podcast|^video|webinar|"
     r"services$|solutions$|^industries|^about deloitte|contact us|^deloitte (global|us|uk)$|% of gdp|\(% of|^event|^population$|\(\w+ 20\d\d\) - |^\w+$|"
+    r"exports by country|imports by country|population, total|, total -|gini index|\(annual %\)|disclosable|procurement|"
+    r"sequence no|record of approval|restructuring paper|\(esrs\)|implementation (support|status)|project - p\d|\bp\d{6}\b|"
+    r"country partnership framework|country report fy|price level index|equivalent units|passengers carried|"
+    r"transactions with the fund|projected payments|history of lending|(first|second|third|fourth|fifth|sixth|seventh|eighth) review|"
+    r"extended credit facility|technical note on|library search|\(national estimate\)|by count - |"
+    r"data & resources|guest post|rewind|^session |public finances in modern history|percent of gdp|summit|"
+    r"conference|terms of reference|project information|environmental and social|commitment plan|\bfy\d\d|audit(ed)? |"
+    r"financial statements|loan agreement|grant agreement|\(english\)$|"
     r"data explorer|^topics?\b|^about\b|^contact|^news\b|^publications?$|^research$|^data$|^\W*$", re.I)
-ESKI_YIL = re.compile(r"\b(19\d\d|20[01]\d|202[0-5])\b")
+ESKI_YIL = re.compile(r"\b(19\d\d|20[01]\d|202[0-6])\b")
 
 
 def _ekle(con, kurum, baslik, ozet, link, tarih, now) -> int:
@@ -87,6 +96,8 @@ def _istek(q: str, gun: int):
 
 def _google(con, kurum, domain, aramalar, now) -> int:
     c = 0
+    simdi = datetime.now(timezone.utc)
+    guncel_yil = {simdi.year, (simdi - timedelta(days=90)).year}  # yıl başında geçen yılın raporları da günceldir
     sorgular = [(f"site:{domain} {q}", TARAMA_GUN) for q in aramalar] +                [(f"site:{domain} {q}", ANA_RAPOR_GUN) for q in ANA_RAPOR_ARAMA[domain]]
     for q, gun in sorgular:
         time.sleep(2)
@@ -106,7 +117,7 @@ def _google(con, kurum, domain, aramalar, now) -> int:
                 continue
             if kurum == "Deloitte" and (DELOITTE_DISLA.search(baslik) or not DELOITTE_DAHIL.search(baslik)):
                 continue
-            if ESKI_YIL.search(baslik) and "2026" not in baslik:
+            if ESKI_YIL.search(baslik) and not any(str(y) in baslik for y in guncel_yil):
                 continue  # eski arşiv sayfası, yeni tarihle dizine girmiş
             tarih = datetime(*t[:6], tzinfo=timezone.utc)
             if tarih < sinir or (gun == ANA_RAPOR_GUN and not re.search(ANA_RAPOR, baslik, re.I)):
@@ -136,10 +147,22 @@ def _ilo(con, now) -> int:
     return c
 
 
+def _bis(con, now) -> int:
+    r = requests.get("https://www.bis.org/doclist/annualeconomicreports.rss", headers=UA, timeout=25)
+    r.raise_for_status()
+    sinir = datetime.now(timezone.utc) - timedelta(days=ANA_RAPOR_GUN)
+    c = 0
+    for e in feedparser.parse(r.content).entries:
+        if e.get("updated_parsed") and (t := datetime(*e.updated_parsed[:6], tzinfo=timezone.utc)) >= sinir:
+            c += _ekle(con, "BIS", e.title.strip(), "", e.link, t, now)
+    return c
+
+
 def collect_kurulus(con) -> int:
     now = datetime.now(timezone.utc).isoformat()
     n = 0
-    for kurum, fn in (("ILO", lambda: _ilo(con, now)),
+    for kurum, fn in (("BIS", lambda: _bis(con, now)),
+                      ("ILO", lambda: _ilo(con, now)),
                       ("IMF", lambda: _google(con, "IMF", "imf.org", IMF_ARAMALAR, now)),
                       ("Dünya Bankası", lambda: _google(con, "Dünya Bankası", "worldbank.org", WB_ARAMALAR, now)),
                       ("Deloitte", lambda: _google(con, "Deloitte", "deloitte.com", DELOITTE_ARAMALAR, now))):

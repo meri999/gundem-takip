@@ -1,8 +1,8 @@
-"""Dünyadan think-tank yayınları: RSS beslemelerini toplar, konu etiketler ve data/gundem.db'ye yazar.
+"""Araştırma yayınları: iktisat odaklı kurumların beslemeleri ve TCMB çalışma tebliğleri (`thinktank` tablosu).
 
-Kurumlar toplum, aile, demografi, yaşlanma, gençlik, eğitim, istihdam ve emek alanlarına göre seçilmiştir; güvenlik, dış politika
-ve siyaset ağırlıklı kurumlar bilerek dışarıda bırakılmıştır. Yalnızca erişilebilen ve tarihli yayın veren beslemeler listededir.
-Brookings, RAND, Chatham House, Carnegie, Urban Institute gibi kurumların beslemeleri botlara kapalı ya da tarihsiz olduğu için yok."""
+Yalnızca erişilebilen beslemeler listededir. OECD ve UNCTAD beslemeleri botlara kapalı (403); Bruegel beslemesi yayın
+değil etkinlik oturumu veriyor. NBER beslemesinde tarih yok: kaydın tarihi, listede ilk görüldüğü gündür."""
+import html
 import re
 from datetime import datetime, timedelta, timezone
 
@@ -11,30 +11,65 @@ import requests
 
 from .topics import tag
 
-UA = {"User-Agent": "gundem-takip/0.1 (kurumsal gundem araci)"}
+UA = {"User-Agent": "Mozilla/5.0 (gundem-takip)"}
 TAG_RE = re.compile(r"<[^>]+>")
+TARIHSIZ = {"NBER"}
 
 THINKTANKLER = [
-    # toplum, aile, demografi, yaşlanma, gençlik, eğitim, istihdam ve emek odaklı kurumlar
-    ("Pew Research Center", "https://www.pewresearch.org/feed/"),
-    ("Resolution Foundation", "https://www.resolutionfoundation.org/feed/"),
-    ("Population Reference Bureau", "https://www.prb.org/feed/"),
-    ("Guttmacher Institute", "https://www.guttmacher.org/rss.xml"),
-    ("Our World in Data", "https://ourworldindata.org/atom.xml"),
-    ("ILC UK (yaşlanma)", "https://ilcuk.org.uk/feed/"),
-    ("Annie E. Casey Foundation", "https://www.aecf.org/rss"),
-    ("Young Foundation", "https://youngfoundation.org/feed/"),
-    ("Nuffield Foundation", "https://www.nuffieldfoundation.org/feed"),
-    ("Learning and Work Institute", "https://learningandwork.org.uk/feed/"),
-    ("Washington Center for Equitable Growth", "https://equitablegrowth.org/feed/"),
-    ("Roosevelt Institute", "https://rooseveltinstitute.org/feed/"),
-    ("W.E. Upjohn Institute", "https://www.upjohn.org/rss.xml"),
-    ("New Economics Foundation", "https://neweconomics.org/rss"),
-    ("Centre for Social Justice", "https://www.centreforsocialjustice.org.uk/feed"),
+    ("NBER", "https://www.nber.org/rss/new.xml"),
     ("CEPR (VoxEU)", "https://cepr.org/rss/vox-content"),
-    ("AEI", "https://www.aei.org/feed/"),
-    ("Aspen Institute", "https://www.aspeninstitute.org/feed/"),
+    ("BIS", "https://www.bis.org/doclist/wppubls.rss"),
+    ("ECB", "https://www.ecb.europa.eu/rss/wppub.html"),
+    ("PIIE", "https://www.piie.com/rss/update.xml"),
+    ("Resolution Foundation", "https://www.resolutionfoundation.org/feed/"),
+    ("Washington Center for Equitable Growth", "https://equitablegrowth.org/feed/"),
 ]
+TEBLIG = "TCMB çalışma tebliği"
+TEBLIG_ADRES = ("https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Yayinlar/Arastirma+Yayinlari/"
+                "Calisma+Tebligleri/")
+KURUMLAR = [k for k, _ in THINKTANKLER] + [TEBLIG]
+AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
+
+
+def oku_tebligler(sayfa: str) -> list[dict]:
+    """TCMB yıl sayfası -> [{baslik, yazar, tarih, link}]. Sayfa yalnız ayı verir; tarih ayın ilk günüdür."""
+    out = []
+    for m in re.finditer(r'<a class="collection-title" href="([^"]+)"[^>]*title="([^"]+)".*?'
+                         r'<p[^>]*>\((.*?);\s*Çalışma Tebliği No:\s*[\d/]+;\s*(\w+) (\d{4})\)', sayfa, re.S):
+        link, baslik, yazar, ay, yil = m.groups()
+        if ay in AYLAR:
+            out.append({"baslik": html.unescape(baslik).strip(), "yazar": html.unescape(TAG_RE.sub("", yazar)).strip(),
+                        "tarih": datetime(int(yil), AYLAR.index(ay) + 1, 1, 9, tzinfo=timezone.utc).isoformat(),
+                        "link": "https://www.tcmb.gov.tr" + html.unescape(link)})
+    return out
+
+
+def collect_teblig(con) -> int:
+    simdi = datetime.now(timezone.utc)
+    n = 0
+    for yil in {simdi.year, (simdi - timedelta(days=60)).year}:
+        r = requests.get(f"{TEBLIG_ADRES}{yil}", headers=UA, timeout=30)
+        if r.status_code == 404:
+            continue  # yılın ilk tebliği henüz çıkmamış
+        r.raise_for_status()
+        r.encoding = "utf-8"
+        for t in oku_tebligler(r.text):
+            if t["tarih"] < (simdi - timedelta(days=90)).isoformat() or con.execute(
+                    "SELECT 1 FROM thinktank WHERE link=?", (t["link"],)).fetchone():
+                continue
+            ozet = t["yazar"]
+            try:  # Türkçe özet tebliğin kendi sayfasındadır
+                s = requests.get(t["link"], headers=UA, timeout=30)
+                s.encoding = "utf-8"
+                m = re.search(r"Özet:\s*(.*?)\s*Anahtar Kelimeler", re.sub(r"\s+", " ", html.unescape(TAG_RE.sub(" ", s.text))))
+                ozet = m[1][:400] if m else ozet
+            except requests.RequestException:
+                pass
+            n += con.execute("INSERT OR IGNORE INTO thinktank(kurum,baslik,ozet,link,tarih,konular,alindi) VALUES(?,?,?,?,?,?,?)",
+                             (TEBLIG, t["baslik"], ozet, t["link"], t["tarih"],
+                              ",".join(tag(f"{t['baslik']} {ozet}")), simdi.isoformat())).rowcount
+    print(f"{TEBLIG}: {n} yeni")
+    return n
 
 
 def collect_thinktank(con) -> int:
@@ -51,12 +86,14 @@ def collect_thinktank(con) -> int:
         c = 0
         for e in feed.entries:
             t = e.get("published_parsed") or e.get("updated_parsed")
-            title = (e.get("title") or "").strip()
-            link = e.get("link")
-            if not (t and title and link):
-                continue  # tarihsiz kayıt "güncel" sayılmaz
-            ozet = TAG_RE.sub("", e.get("summary", "")).strip()[:400]
-            tarih = datetime(*t[:6], tzinfo=timezone.utc).isoformat()
+            title = re.sub(r"\s+", " ", html.unescape(e.get("title") or "")).split(" -- by ")[0].strip()
+            link = (e.get("link") or "").split("#")[0]
+            if not (title and link and (t or kurum in TARIHSIZ)) or "/events/" in link:
+                continue  # tarihsiz kayıt ve etkinlik duyurusu "güncel yayın" sayılmaz
+            ozet = re.sub(r"\s+", " ", html.unescape(TAG_RE.sub(" ", e.get("summary", "")))).strip()[:400]
+            tarih = datetime(*t[:6], tzinfo=timezone.utc).isoformat() if t else now
+            if tarih > now:
+                continue
             c += con.execute(
                 "INSERT OR IGNORE INTO thinktank(kurum,baslik,ozet,link,tarih,konular,alindi) VALUES(?,?,?,?,?,?,?)",
                 (kurum, title, ozet, link, tarih, ",".join(tag(f"{title} {ozet}")), now)).rowcount

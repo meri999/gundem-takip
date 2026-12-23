@@ -19,6 +19,9 @@ CREATE TABLE IF NOT EXISTS thinktank(
 CREATE TABLE IF NOT EXISTS kurulus(
     kurum TEXT, baslik TEXT, ozet TEXT, link TEXT UNIQUE, tarih TEXT, konular TEXT, alindi TEXT
 );
+CREATE TABLE IF NOT EXISTS gosterge(
+    ad TEXT, donem TEXT, deger REAL, alindi TEXT, UNIQUE(ad, donem)
+);
 CREATE TABLE IF NOT EXISTS events(
     date TEXT, kind TEXT, source TEXT, title TEXT, detail TEXT, link TEXT, topics TEXT,
     UNIQUE(date, kind, source, title)

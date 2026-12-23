@@ -15,18 +15,13 @@ RSS_SOURCES = [
     ("CNBC-e", "ekonomi", "https://www.cnbce.com/rss"),
     ("BloombergHT", "ekonomi", "https://www.bloomberght.com/rss"),
     ("Marketing Türkiye", "ekonomi", "https://www.marketingturkiye.com.tr/feed/"),
-    # NTV: toplumsal araştırmalar için gündem, sağlık, eğitim ve ekonomi bölümleri
     ("NTV Gündem", "turkiye", "https://www.ntv.com.tr/gundem.rss"),
     ("NTV Ekonomi", "ekonomi", "https://www.ntv.com.tr/ekonomi.rss"),
-    ("NTV Sağlık", "turkiye", "https://www.ntv.com.tr/saglik.rss"),
-    ("NTV Eğitim", "turkiye", "https://www.ntv.com.tr/egitim.rss"),
-    ("arXiv cs.AI", "yz", "https://export.arxiv.org/rss/cs.AI"),
-    ("arXiv cs.CY", "yz", "https://export.arxiv.org/rss/cs.CY"),
 ]
 
 
-# Panelde yalnızca bu kaynaklardan gelen haberler gösterilir (yerel, spor, kulüp, parti, belediye, yabancı dilli
-# ve bilinmeyen siteler panele girmez). Ad, küçük harfe çevrilip "|" öncesine kısaltılarak karşılaştırılır.
+# Yalnızca bu kaynaklardan gelen haberler kaydedilir (yerel, spor, kulüp, parti, belediye, yabancı dilli
+# ve bilinmeyen siteler alınmaz; veritabanı GitHub'ın 100 MB dosya sınırını aşmasın diye). Ad, küçük harfe çevrilip "|" öncesine kısaltılarak karşılaştırılır.
 HABER_KAYNAKLARI = {
     # ajans ve ulusal haber
     "anadolu ajansı", "aa güncel", "aa ekonomi", "aa", "trt haber", "anka haber", "dha", "ihlas haber ajansı",
@@ -64,10 +59,6 @@ def haber_kaynagi_uygun(kaynak: str) -> bool:
     k = _katla(kaynak).split("|")[0].strip()
     return k in _KAYNAK_NORM or any(_katla(i) in k for i in HABER_KAYNAK_IFADELERI)
 
-# Sosyal gündem vekilleri (X API ücretli olduğu için)
-GOOGLE_TRENDS = [("Google Trends TR", "TR"), ("Google Trends ABD", "US")]
-WIKI_PROJECTS = [("Vikipedi TR", "tr.wikipedia"), ("Wikipedia EN", "en.wikipedia")]
-
 # Konu -> anahtar kelimeler (küçük harf). Eşleşme kuralı:
 #   "kelime"  -> kelimenin başında eşleşir (ekler serbest: "yaşlı" -> "yaşlıların")
 #   "=kelime" -> yalnızca tam kelime ("=zam" "zaman"ı yakalamaz)
@@ -81,7 +72,7 @@ TOPICS = {
                              "=zammı", "=zamlar", "ekonomi", "inflation", "interest rate", "=gdp", "büyüme",
                              "orta vadeli program", "hasıla", "fiyat endeks", "güven endeks",
                              "reel getiri", "sanayi üretim", "politika faiz", "faiz karar", "vergi", "kamu borç", "kapasite kullanım", "reel kesim", "iktisadi yönelim",
-                             "nakit gerçekleşme", "borç stoku", "para ve banka", "mevduat", "kredi", "tahvil", "enflasyon raporu"],
+                             "nakit gerçekleşme", "borç stoku", "para ve banka", "mevduat", "kredi", "tahvil", "enflasyon raporu", "para politikası", "finansal istikrar", "para politikas"],
     "Döviz ve dış denge": ["=dolar", "=euro", "döviz kuru", "kur hareket", "=altın", "borsa", "cari açık",
                            "petrol fiyat", "brent", "ham petrol", "rezerv", "dış borç", "=cds", "ödemeler dengesi",
                            "exchange rate", "current account", "=lira", "türk lirası", "yatırım pozisyon", "efektif"],
@@ -99,6 +90,17 @@ TOPICS = {
                                    "unemployment", "employment", "işçi", "ücret", "!ücretsiz", "asgari ücret",
                                    "toplu sözleşme", "işgücüne katılım", "=neet", "platform çalış", "iş gücü",
                                    "mesai", "çalışma saat", "iş kaybı", "işten çıkar"],
+    "Sanayi ve lojistik": ["sanayi", "imalat", "=liman", "limanı", "limanlar", "lojistik", "navlun", "konteyner",
+                           "taşımacılık", "denizcilik", "otomotiv", "motorlu kara taşıt", "traktör", "tarım makine",
+                           "kâğıt sektör", "kağıt sektör", "ambalaj", "inşaat", "çimento", "demir çelik",
+                           "elektrik fiyat", "doğal gaz fiyat", "enerji fiyat", "geri dönüşüm", "atık yönetim",
+                           "kapasite kullanım", "ciro endeks", "manufactur", "industrial", "shipping", "freight",
+                           "=port", "=ports", "container", "logistics", "automotive", "supply chain", "construction"],
+    "Kocaeli ve bölge": ["kocaeli", "gebze", "izmit", "dilovası", "doğu marmara", "marmara bölge", "bölgesel",
+                         "il bazında", "regional development", "regional inequal", "regional econom", "=regions"],
+    "Verimlilik ve beşerî sermaye": ["verimlilik", "inovasyon", "=ar-ge", "patent", "beşeri sermaye", "beşerî sermaye",
+                                     "girişimcilik", "productivity", "innovation", "human capital", "automation",
+                                     "=robots"],
     "Konut ve kent": ["konut", "kira", "kentsel dönüşüm", "kentleşme", "housing", "mahalle", "belediye"],
     # --- Aile, nüfus, yaşam döngüsü ---
     "Nüfus ve doğurganlık": ["nüfus", "doğurganlık", "doğum oran", "doğum sayı", "doğum istatistik",
@@ -135,7 +137,7 @@ TOPICS = {
                            "gelenek", "kuşaklar arası", "kültürel miras", "kültürel", "!festival", "!konser"],
     # --- Teknoloji ---
     "Yapay zekâ": ["yapay zeka", "yapay zekâ", "artificial intelligence", "=llm", "chatgpt", "language model",
-                   "machine learning", "makine öğren", "openai", "anthropic", "gemini", "=agent", "generative"],
+                   "machine learning", "makine öğren", "openai", "anthropic", "gemini", "=agent", "generative", "=ai"],
     "Dijital hayat ve sosyal medya": ["sosyal medya", "dijital", "siber", "internet kullan", "ekran süre",
                                       "dijital bağımlılık", "online", "social media", "platform", "bilişim"],
     # --- Toplum ve dünya ---
@@ -147,7 +149,6 @@ TOPICS = {
                           "torba yasa", "resmi gazete", "parliament", "komisyon"],
     "Dış politika ve güvenlik": ["savaş", "ateşkes", "=nato", "gazze", "ukrayna", "=war", "ceasefire",
                                  "sanctions", "dışişleri", "diplomasi", "avrupa birliği", "=ab"],
-    # Kuruluş yayınlarında ayrı başlık olan konu; panelde buton değildir
     "Uluslararası ticaret": ["dış ticaret", "uluslararası ticaret", "ihracat", "ithalat", "gümrük", "serbest ticaret",
                              "ticaret savaş", "tedarik zincir", "=trade", "tariff", "export", "import", "supply chain",
                              "customs", "free trade", "!trade union", "!trade unions", "!ticaret bakanlığı", "!ticaret odası",
@@ -156,25 +157,16 @@ TOPICS = {
                                 "araştırma sonuç", "anket", "survey", "endeks"],
 }
 
-# Site gezinmesindeki konu butonları: kategori -> TOPICS adları (bir konu birden çok kategoride olabilir)
+# Konu süzgeci: kategori -> TOPICS adları (bir konu birden çok kategoride olabilir)
 KATEGORILER = {
-    "Toplum ve aile": ["Aile ve evlilik", "Çocuk ve çocuk koruma", "Kadın ve toplumsal cinsiyet", "Engellilik",
-                       "Yoksulluk ve sosyal koruma", "Değerler ve kültür", "Bağımlılık ve suç"],
-    "Demografi": ["Nüfus ve doğurganlık", "Göç ve mülteciler", "Yaşlılık ve bakım", "Emeklilik ve sosyal güvenlik"],
-    "Sağlık": ["Sağlık ve ruh sağlığı"],
-    "Yapay zekâ ve teknoloji": ["Yapay zekâ", "Dijital hayat ve sosyal medya"],
-    "Gençlik ve eğitim": ["Gençlik", "Eğitim"],
-    "Emek piyasası": ["İstihdam ve çalışma hayatı"],
-    "Dış ticaret ve döviz piyasası": ["Uluslararası ticaret", "Döviz ve dış denge"],
-    "Makroekonomi": ["Ekonomi ve enflasyon", "Yaşam maliyeti ve gelir"],
-    "Kalkınma": ["Kalkınma", "Konut ve kent", "Yoksulluk ve sosyal koruma"],
+    "Makro ve para": ["Ekonomi ve enflasyon"],
+    "Dış ticaret ve kur": ["Uluslararası ticaret", "Döviz ve dış denge"],
+    "Emek ve gelir": ["İstihdam ve çalışma hayatı", "Yaşam maliyeti ve gelir", "Yoksulluk ve sosyal koruma",
+                      "Emeklilik ve sosyal güvenlik", "Nüfus ve doğurganlık"],
+    "Sanayi ve lojistik": ["Sanayi ve lojistik"],
+    "Kocaeli ve bölge": ["Kocaeli ve bölge"],
+    "Teknoloji ve verimlilik": ["Yapay zekâ", "Verimlilik ve beşerî sermaye"],
 }
-
-# Kuruluş yayınları sayfasının başlıkları: kategorilerle aynı
-KURULUS_KATEGORILERI = dict(KATEGORILER)
-# Bir yayın birden çok başlığa uyarsa en özgül olana yazılır
-KURULUS_ONCELIK = ["Dış ticaret ve döviz piyasası", "Demografi", "Gençlik ve eğitim", "Sağlık",
-                   "Yapay zekâ ve teknoloji", "Emek piyasası", "Makroekonomi", "Kalkınma", "Toplum ve aile"]
 
 # Kayda değer bilgi taşımayan, her kayda yapışan konular (olay etiketlerinden çıkarılır)
 GENEL_KONULAR = {"İstatistik ve araştırma", "Meclis ve mevzuat"}
@@ -183,7 +175,7 @@ GENEL_KONULAR = {"İstatistik ve araştırma", "Meclis ve mevzuat"}
 TAKVIM_KURUMLARI = {"TÜİK"}
 
 
-# Think-tank başlıkları İngilizce olduğu için konu sözlüğüne İngilizce karşılıklar eklenir.
+# Araştırma başlıkları İngilizce olduğu için konu sözlüğüne İngilizce karşılıklar eklenir.
 _EN_EK = {
     "İstihdam ve çalışma hayatı": ["labor market", "labour market", "worker", "wages", "=wage", "workforce", "gig economy",
                                    "paid leave", "union", "remote work", "job quality", "low-paid", "earnings",
@@ -198,23 +190,17 @@ _EN_EK = {
     "Gençlik": ["young people", "young adults", "gen z", "millennials"],
     "Eğitim": ["students", "teachers", "university", "college", "student loan", "higher education", "apprentice",
                "skills", "schools"],
-    "Yoksulluk ve sosyal koruma": ["inequality", "welfare", "low income", "living standards", "benefits", "income support"],
+    "Yoksulluk ve sosyal koruma": ["inequality", "welfare", "low income", "living standards", "unemployment benefit", "social benefit", "welfare benefit", "income support"],
     "Konut ve kent": ["rents", "=rent", "homeownership"],
     "Kadın ve toplumsal cinsiyet": ["=women", "gender gap", "maternal"],
     "Engellilik": ["disabled"],
     "Sağlık ve ruh sağlığı": ["mental health", "healthcare", "hospital"],
     # IMF, Dünya Bankası gibi kuruluşların makroekonomi başlıkları
     "Ekonomi ve enflasyon": ["economic outlook", "global economy", "economic growth", "economic prospects", "=gdp",
-                             "=inflation", "financial stability", "fiscal monitor", "public debt", "economic activity"],
+                             "=inflation", "financial stability", "fiscal monitor", "public debt", "economic activity", "monetary polic",
+                             "central bank", "fiscal", "macroprudential", "sovereign debt", "recession", "=bank",
+                             "=banks", "banking"],
+    "Döviz ve dış denge": ["exchange rates", "capital flow", "foreign reserves", "global imbalance", "=dollar"],
 }
 for _k, _v in _EN_EK.items():
     TOPICS[_k] = TOPICS[_k] + _v
-
-# Think-tank listesinde gösterilmeyen konular (güvenlik, dış politika, iklim, siyaset)
-THINKTANK_DISLANAN = {"Dış politika ve güvenlik", "İklim ve afet", "Meclis ve mevzuat"}
-
-# Başlıkta geçerse think-tank yayını gösterilmez: güvenlik/siyaset sözcükleri ve rapor alt sayfaları
-THINKTANK_BASLIK_DISLA = (r"\b(war|wars|military|defen[cs]e|nato|ukrain\w*|russia\w*|taiwan|nuclear|sanctions?|elections?|"
-                          r"congress\w*|senate|white house|trump|biden|republican\w*|democrat\w*|supreme court|"
-                          r"organi[sz]ed crime|crime|terror\w*|geopolit\w*|diplomac\w*|the fed|federal reserve|treasury|acknowledg\w*)\b|"
-                          r"^(methodology|acknowledg\w*|appendix|topline|about this report|data explorer)")

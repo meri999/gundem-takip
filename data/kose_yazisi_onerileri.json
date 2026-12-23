@@ -2,7 +2,7 @@
  "hazirlanma": "2026-12-14",
  "oneriler": [
   {
-   "kategori": "Makroekonomi",
+   "kategori": "Makro ve para",
    "baslik": "Faiz %36'da Sabit, Beklenti Geriledi: 2027'ye Girerken Para Politikası",
    "tez": "Merkez Bankası yılın son toplantısında politika faizini değiştirmedi ve sıkı duruşu sürdüreceğini yazdı. Piyasanın enflasyon beklentisinin gerilemesi bu kararı destekliyor mu, yoksa beklentiler hâlâ hedefin uzağında mı? Asıl soru budur.",
    "zaman": "Bu hafta, ocak ayındaki ilk PPK toplantısından önce",
@@ -47,7 +47,7 @@
    ]
   },
   {
-   "kategori": "Makroekonomi",
+   "kategori": "Makro ve para",
    "baslik": "Bütçe Maratonu Bitiyor: Genel Kuruldan Çıkan Metin Neyi Değiştirdi?",
    "tez": "Bütçe görüşmeleri bakanlık bakanlık ilerlerken kamuoyu tartışması birkaç kaleme sıkışıyor. Kasım nakit gerçekleşmeleriyle 2027 tahminlerini yan yana okumak, hedeflerin ne kadar gerçekçi olduğunu gösterir.",
    "zaman": "Genel Kuruldaki son oylamadan önce",
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "kategori": "Emek piyasası",
+   "kategori": "Emek ve gelir",
    "baslik": "Asgari Ücret Masasında Türk-İş Yok: Pazarlık Kimin Adına Yapılıyor?",
    "tez": "Asgari ücret komisyonu ilk toplantısını işçi konfederasyonu olmadan yaptı. Komisyonun yapısı ve asgari ücretin ücret dağılımındaki yeri, kararın kime ne ölçüde dokunacağını belirler.",
    "zaman": "Salı günkü ikinci toplantı öncesi; 15 Aralık ücretli çalışan verisiyle",
@@ -148,7 +148,7 @@
    ]
   },
   {
-   "kategori": "Demografi",
+   "kategori": "Emek ve gelir",
    "baslik": "Ocak Emekli Zammı: Altı Aylık Enflasyon Formülü Neyi Telafi Ediyor?",
    "tez": "Emekli aylığı artışı geçmiş enflasyona bağlı olduğu için alım gücünü ancak geriden yakalar. Formülün kimi koruduğu, en düşük aylık ve refah payı tartışmasıyla birlikte okunmalıdır.",
    "zaman": "Aralık enflasyonu açıklanmadan önce",
@@ -191,7 +191,7 @@
    ]
   },
   {
-   "kategori": "Kalkınma",
+   "kategori": "Emek ve gelir",
    "baslik": "Gelir Dağılımı ve Yoksulluk Verileri Gelirken: İş Bulmak Yoksulluktan Çıkarıyor mu?",
    "tez": "Dünya Bankası yoksullukla mücadelede işi merkeze koyuyor. Türkiye'de çalışanlar arasındaki yoksulluk ve gelir dağılımı, bu tezin ne kadar geçerli olduğunu sınamak için iyi bir zemin.",
    "zaman": "22 Aralık gelir dağılımı ve 29 Aralık yoksulluk verisiyle",
@@ -245,7 +245,7 @@
    ]
   },
   {
-   "kategori": "Kalkınma",
+   "kategori": "Kocaeli ve bölge",
    "baslik": "İl Bazında Gelir Açıklandı: İhracatçı İller Zenginleşiyor mu?",
    "tez": "Ticaret Bakanlığı 32 ilin bir milyar doların üzerinde ihracat yaptığını söylüyor. İl bazında kişi başına gelirle yan yana konduğunda, ihracatın bölgesel farkları kapatıp kapatmadığı görülebilir.",
    "zaman": "Bu hafta",
@@ -286,7 +286,7 @@
    ]
   },
   {
-   "kategori": "Kalkınma",
+   "kategori": "Sanayi ve lojistik",
    "baslik": "Konut Satışları ve İnşaat Maliyeti: Kira Kimin Cebine Gidiyor?",
    "tez": "Konut fiyatını iten güç maliyetten çok talep ve finansmana bağlı olabilir. İnşaat maliyeti ile satış verisini birlikte okumak bu ayrımı görünür kılar.",
    "zaman": "17 Aralık konut satış verisiyle",
@@ -335,7 +335,7 @@
    ]
   },
   {
-   "kategori": "Dış ticaret ve döviz piyasası",
+   "kategori": "Dış ticaret ve kur",
    "baslik": "Rezervler 140 Milyar Doları Aştı: Brüt Rakam Neyi Göstermez?",
    "tez": "Üç haftalık düşüşün ardından gelen artış manşete taşındı. Rezervin ne kadar sağlam olduğunu söylemek için brüt rakamdan çok net rezerv, swap hariç rezerv ve kısa vadeli borca oranı önemlidir.",
    "zaman": "Bu hafta, perşembe günkü haftalık veriyle",
@@ -378,7 +378,7 @@
    ]
   },
   {
-   "kategori": "Dış ticaret ve döviz piyasası",
+   "kategori": "Dış ticaret ve kur",
    "baslik": "İhracatta Hacim mi Arttı, Fiyat mı? Dış Ticaret Endeksleriyle Okumak",
    "tez": "İhracatın dolar cinsinden artışı, satılan malın miktarındaki artışla aynı şey değildir. Birim değer ve miktar endeksleri ayrıştırıldığında rekabet gücü tartışması başka bir yere oturur.",
    "zaman": "31 Aralık Kasım dış ticaret verisi öncesi",
@@ -419,7 +419,7 @@
    ]
   },
   {
-   "kategori": "Sağlık",
+   "kategori": "Emek ve gelir",
    "baslik": "Sağlık Harcaması %45 Arttı: Cepten Ödenen Pay Ne Anlatıyor?",
    "tez": "Sağlık harcamasının GSYH'ye oranı az değişirken hanelerin cebinden yaptığı harcama ve özel harcama toplamdan daha hızlı büyüdü. Bu, kamu sağlık sisteminin kapsamı ve erişim hakkında bir şey söylüyor.",
    "zaman": "Bu hafta, veri yeniyken",
@@ -463,7 +463,7 @@
    ]
   },
   {
-   "kategori": "Gençlik ve eğitim",
+   "kategori": "Emek ve gelir",
    "baslik": "Eğitim Harcaması Arttı, GSYH'deki Payı Geriledi: Devlet Eğitime Ne Kadar Ayırıyor?",
    "tez": "Eğitim harcaması nominal olarak hızla büyürken hem toplam harcamanın hem de devletin eğitim harcamasının GSYH'ye oranı geriledi. Harcamanın ne kadarını hanelerin üstlendiği, fırsat eşitliği tartışmasını doğrudan ilgilendirir.",
    "zaman": "Bu hafta",
@@ -507,7 +507,7 @@
    ]
   },
   {
-   "kategori": "Yapay zekâ ve teknoloji",
+   "kategori": "Teknoloji ve verimlilik",
    "baslik": "Yerli Dil Modeli BİLGE: Kamu Yapay Zekâ Yatırımı Neyi Satın Alır?",
    "tez": "TÜBİTAK'ın modeli kullanıma açıldı. Ekonomist için soru, kamu kaynağıyla geliştirilen bir modelin hangi piyasa eksikliğini kapattığı ve küçük ölçekli modellerin gelişmekte olan ülkeler için ne kadar mantıklı olduğudur.",
    "zaman": "Bu hafta",
@@ -563,7 +563,7 @@
    ]
   },
   {
-   "kategori": "Toplum ve aile",
+   "kategori": "Emek ve gelir",
    "baslik": "Sosyal Koruma Harcaması Kime Ulaşıyor?",
    "tez": "Sosyal koruma harcamasının büyüklüğü kadar hangi risk grubuna (yaşlılık, hastalık, işsizlik, aile ve çocuk) gittiği önemlidir. Aile Bakanlığının personel artışı, hizmet kapasitesi sorusunu da gündeme getiriyor.",
    "zaman": "18 Aralık sosyal koruma verisiyle",

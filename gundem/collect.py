@@ -1,8 +1,7 @@
 """Veri toplama: python -m gundem.collect"""
+import hashlib
 import re
-import time
 from datetime import datetime, timedelta, timezone
-from xml.etree import ElementTree as ET
 
 import feedparser
 import requests
@@ -11,7 +10,7 @@ from . import config
 from .db import connect
 from .topics import tag
 
-UA = {"User-Agent": "gundem-takip/0.1 (kurumsal gundem araci)"}
+UA = {"User-Agent": "gundem-takip/1.0"}
 TAG_RE = re.compile(r"<[^>]+>")
 
 
@@ -52,73 +51,23 @@ def collect_rss(con) -> int:
     return n
 
 
-def collect_google_trends(con) -> int:
-    today = datetime.now(timezone.utc).date().isoformat()
-    n = 0
-    for name, geo in config.GOOGLE_TRENDS:
-        try:
-            r = requests.get(f"https://trends.google.com/trending/rss?geo={geo}", headers=UA, timeout=20)
-            root = ET.fromstring(r.content)
-        except Exception as e:
-            print(f"[!] {name}: {e}")
-            continue
-        ns = {"ht": "https://trends.google.com/trending/rss"}
-        for i, item in enumerate(root.iter("item"), 1):
-            term = (item.findtext("title") or "").strip()
-            traffic = (item.findtext("ht:approx_traffic", namespaces=ns) or "0").replace("+", "").replace(",", "")
-            val = float(traffic) if traffic.isdigit() else 0.0
-            cur = con.execute("INSERT OR IGNORE INTO trends VALUES(?,?,?,?,?)", (today, name, i, term, val))
-            n += cur.rowcount
-        print(f"{name}: toplam {n}")
-    return n
-
-
-def collect_wikipedia(con) -> int:
-    d = datetime.now(timezone.utc).date() - timedelta(days=2)  # veri 1-2 gün gecikmeli
-    n = 0
-    skip = ("Special:", "Özel:", "Main_Page", "Ana_Sayfa", "Vikipedi:", "Wikipedia:", "-")
-    for name, proj in config.WIKI_PROJECTS:
-        url = f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/{proj}/all-access/{d:%Y/%m/%d}"
-        try:
-            arts = requests.get(url, headers=UA, timeout=20).json()["items"][0]["articles"]
-        except Exception as e:
-            print(f"[!] {name}: {e}")
-            continue
-        rank = 0
-        for a in arts:
-            if a["article"].startswith(skip):
-                continue
-            rank += 1
-            if rank > 30:
-                break
-            cur = con.execute(
-                "INSERT OR IGNORE INTO trends VALUES(?,?,?,?,?)",
-                (d.isoformat(), name, rank, a["article"].replace("_", " "), a["views"]),
-            )
-            n += cur.rowcount
-        print(f"{name}: {rank} madde")
-    return n
-
-
 def retag(con) -> int:
-    """Konu sözlüğü değiştiğinde eski kayıtları da yeniden etiketler."""
-    rows = con.execute("SELECT id, title, summary, topics FROM items").fetchall()
+    """Konu sözlüğü değiştiyse yayınları ve son 14 günün haberlerini yeniden etiketler; değişmediyse iş yapmaz."""
+    imza = hashlib.sha256(repr(config.TOPICS).encode()).hexdigest()
+    con.execute("CREATE TABLE IF NOT EXISTS ayar(ad TEXT PRIMARY KEY, deger TEXT)")
+    if con.execute("SELECT 1 FROM ayar WHERE ad='sozluk' AND deger=?", (imza,)).fetchone():
+        return 0
+    sinir = (datetime.now(timezone.utc) - timedelta(days=14)).isoformat()
     n = 0
-    for id_, title, summ, old in rows:
-        new = ",".join(tag(f"{title} {summ}"))
-        if new != old:
-            con.execute("UPDATE items SET topics=? WHERE id=?", (new, id_))
-            n += 1
-    for rid, baslik, ozet, old in con.execute("SELECT rowid, baslik, ozet, konular FROM thinktank").fetchall():
-        new = ",".join(tag(f"{baslik} {ozet}"))
-        if new != old:
-            con.execute("UPDATE thinktank SET konular=? WHERE rowid=?", (new, rid))
-            n += 1
-    for rid, baslik, ozet, old in con.execute("SELECT rowid, baslik, ozet, konular FROM kurulus").fetchall():
-        new = ",".join(tag(f"{baslik} {ozet}"))
-        if new != old:
-            con.execute("UPDATE kurulus SET konular=? WHERE rowid=?", (new, rid))
-            n += 1
+    for tablo, baslik, ozet, konu, kosul, prm in (
+            ("items", "title", "summary", "topics", "category='resmi' OR published >= ?", (sinir,)),
+            ("thinktank", "baslik", "ozet", "konular", "1", ()), ("kurulus", "baslik", "ozet", "konular", "1", ())):
+        for rid, b, o, eski in con.execute(f"SELECT rowid,{baslik},{ozet},{konu} FROM {tablo} WHERE {kosul}", prm).fetchall():
+            yeni = ",".join(tag(f"{b} {o}"))
+            if yeni != eski:
+                con.execute(f"UPDATE {tablo} SET {konu}=? WHERE rowid=?", (yeni, rid))
+                n += 1
+    con.execute("INSERT OR REPLACE INTO ayar VALUES('sozluk',?)", (imza,))
     print(f"Yeniden etiketlenen: {n}")
     return n
 
@@ -131,19 +80,20 @@ def safe(label, fn, con):
 
 
 def main():
-    from .events import collect_genel_kurul, collect_komisyon, collect_tuik_takvim
-    from .thinktank import collect_thinktank
+    from .events import collect_tuik_takvim
+    from .thinktank import collect_teblig, collect_thinktank
+    from .gosterge import collect_gosterge
     from .kurulus import collect_kurulus
     from .resmi import collect_hazine, collect_tcmb, collect_tuik_yayinlari
     with connect() as con:
         collect_rss(con)
-        safe("TBMM Genel Kurul", collect_genel_kurul, con)
-        safe("TBMM Komisyon", collect_komisyon, con)
+        safe("Göstergeler", collect_gosterge, con)
         safe("TÜİK takvim", collect_tuik_takvim, con)
         safe("TCMB duyuruları", collect_tcmb, con)
         safe("Hazine duyuruları", collect_hazine, con)
         safe("TÜİK bültenleri", collect_tuik_yayinlari, con)
-        safe("Think-tank", collect_thinktank, con)
+        safe("Araştırma", collect_thinktank, con)
+        safe("TCMB tebliğleri", collect_teblig, con)
         safe("Kuruluş yayınları", collect_kurulus, con)
         retag(con)
         total = con.execute("SELECT COUNT(*) FROM items").fetchone()[0]

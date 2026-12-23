@@ -1,5 +1,5 @@
 """Resmî kurum duyuruları doğrudan kaynağından: TCMB (RSS), Hazine ve Maliye Bakanlığı (site REST API'si),
-TÜİK (yayımlanan bültenler; takvim verisinden). Hepsi `items` tablosuna yazılır, panelde haber gibi görünür."""
+TÜİK (yayımlanan bültenler; takvim verisinden). Hepsi `items` tablosuna yazılır, `category='resmi'` ile."""
 import html
 import re
 from datetime import datetime, timedelta, timezone

@@ -10,23 +10,20 @@ from datetime import date, datetime, timedelta, timezone
 import feedparser
 import requests
 
+from .config import haber_kaynagi_uygun
 from .db import connect
 from .topics import tag
 
-UA = {"User-Agent": "gundem-takip/0.1 (kurumsal gundem araci)"}
+UA = {"User-Agent": "gundem-takip/1.0"}
 
-SOSYAL = ("nüfus OR doğurganlık OR doğum OR yaşlı OR emekli OR aile OR evlilik OR boşanma OR genç OR gençlik "
-          "OR çocuk OR kadın OR engelli OR yoksulluk OR göç")
 # (anahtar, kategori, sorgu)
 SORGULAR = [
-    ("sosyal", "turkiye", f"({SOSYAL})"),
-    ("meclis_sosyal", "turkiye",
-     "(TBMM OR Meclis OR milletvekili OR \"kanun teklifi\" OR \"Genel Kurul\") "
-     "(aile OR genç OR gençlik OR yaşlı OR emekli OR nüfus OR doğum OR çocuk OR kadın OR engelli OR evlilik)"),
-    ("meclis_genel", "turkiye", "(TBMM OR \"Genel Kurul\" OR \"kanun teklifi\" OR milletvekili)"),
     ("ekonomi", "ekonomi", "(enflasyon OR faiz OR \"asgari ücret\" OR \"Merkez Bankası\" OR bütçe OR TÜİK)"),
-    ("dunya", "dunya", "(savaş OR ateşkes OR NATO OR \"Avrupa Birliği\" OR ABD OR Rusya OR Gazze OR Ukrayna)"),
-    ("yz", "yz", "(\"yapay zeka\" OR ChatGPT OR OpenAI OR \"yapay zekâ\")"),
+    ("ticaret", "ekonomi", "(ihracat OR ithalat OR \"cari açık\" OR \"döviz kuru\" OR gümrük)"),
+    ("emek", "ekonomi", "(istihdam OR işsizlik OR \"toplu sözleşme\" OR emekli OR \"gelir dağılımı\")"),
+    ("sanayi", "ekonomi", "(\"sanayi üretimi\" OR lojistik OR navlun OR konteyner OR limanı OR otomotiv OR \"tarım makineleri\")"),
+    ("kocaeli", "ekonomi", "(Kocaeli OR Gebze OR İzmit) (sanayi OR yatırım OR ihracat OR liman OR istihdam)"),
+    ("yz", "yz", "(\"yapay zeka\" OR \"yapay zekâ\") (ekonomi OR istihdam OR verimlilik OR yatırım)"),
 ]
 
 
@@ -65,7 +62,7 @@ def main(days: int = 30):
                     if title.endswith(f" - {src}"):
                         title = title[: -len(src) - 3]
                     link = e.get("link")
-                    if not title or not link:
+                    if not title or not link or not haber_kaynagi_uygun(src):
                         continue
                     pub = datetime(*e.published_parsed[:6], tzinfo=timezone.utc).isoformat() \
                         if e.get("published_parsed") else d.isoformat()
