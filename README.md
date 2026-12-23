@@ -10,7 +10,7 @@ pip install -r requirements.txt
 python -m gundem.collect        # günlük veri toplama
 python -m gundem.backfill 2     # Google Haberler'den son günlerin haberleri (öneri hazırlığı için)
 streamlit run app.py            # paneli açar
-python -m unittest tests.test_masa
+python -m unittest tests.test_masa tests.test_oneri
 ```
 
 ## Sayfalar
@@ -18,7 +18,7 @@ python -m unittest tests.test_masa
 |---|---|
 | Önemli yayınlar | Son 30 günün en çok 15 yayını, seçilme nedeniyle: Türkiye, Dünya, Araştırma. Word notu olarak indirilir |
 | Veri ve takvim | Politika faizi, enflasyon, işsizlik, kur, cari denge, rezerv; altında TÜİK, TCMB, Fed ve ECB tarihleri |
-| Yazı masası | Köşe yazısı önerileri: tez, rakam, karşı görüş, kaynak (`data/kose_yazisi_onerileri.json`, elle güncellenir) |
+| Yazı masası | Köşe yazısı önerileri: tez, rakam, karşı görüş, kaynak (`data/kose_yazisi_onerileri.json`). Her pazartesi 16.00'da 5 yeni öneriyle kendiliğinden yenilenir |
 | Arşiv | Son 100 günün bütün yayınları; konu, kurum, tarih ve sözcükle arama |
 
 Konular sayfa değil süzgeçtir: Makro ve para, Dış ticaret ve kur, Emek ve gelir, Sanayi ve lojistik, Kocaeli ve bölge, Teknoloji ve verimlilik (`gundem/config.py`, `KATEGORILER`).
@@ -40,6 +40,9 @@ Dünya ve Araştırma'da boş kalan yer Türkiye yayınlarına geçer.
 - `gundem/gosterge.py`: göstergeler; `gundem/events.py`, `gundem/takvim.py`: takvim
 - `gundem/yayin.py`: ortak yayın listesi ve seçim; `gundem/ozet.py`: Word notu; `gundem/theme.py`: görünüm
 - `.github/workflows/collect.yml`: her sabah otomatik toplama
+
+## Haftalık öneriler
+Önerileri zamanlanmış bir Claude görevi yazar; kuralları `docs/oneri_yonergesi.md` dosyasındadır. `gundem/oneri.py` yayından önce denetler: kaynak veritabanında yoksa, metindeki bir sayı kartın kaynaklarında geçmiyorsa, zorunlu alan boşsa ya da veri 48 saatten eskiyse öneriler yayımlanmaz, eskileri kalır. Denetim tezin niteliğini ölçmez.
 
 ## Takvime olay eklemek
 `gundem/takvim.py` içindeki `PLANLI` listesine bir satır ekleyin: başlangıç, bitiş, ad, kapsam (TR, DUNYA) ve **kaynak**. Doğrulanmamış tarih eklemeyin. 2028 tarihleri Aralık 2027'de eklenmelidir.
