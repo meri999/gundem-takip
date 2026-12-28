@@ -1,89 +1,22 @@
 {
- "hazirlanma": "2026-12-23",
+ "hazirlanma": "2026-12-28",
  "oneriler": [
   {
    "kategori": "Emek ve gelir",
-   "baslik": "36 Bin 521 Lira: Kaybı Kapatmak Zam Sayılır mı?",
-   "tez": "Yeni asgari ücretteki yaklaşık %30 artış, kasım ayındaki %30,08 yıllık enflasyonla aynı hizada. Bu, büyük ölçüde geçen bir yılın kaybını geri veriyor; refah artışı sayılmaz. Ücretin 2027'de ne kadar eriyeceğini ise bundan sonraki enflasyon belirleyecek.",
-   "zaman": "Hemen; aralık enflasyonu açıklanmadan önce",
-   "kanca": "Yeni asgari ücret bu hafta 36 bin 521 lira olarak belirlendi. Tartışma zam oranında yoğunlaşıyor; oysa asıl soru paranın yıl boyunca ne alacağı.",
-   "acilis": "Ocakta maaşını alan bir çalışan markete gidiyor ve sepetini rahatça dolduruyor. Aynı sepeti aynı maaşla sonbaharda doldurabilecek mi?",
-   "karsi_gorus": "Ücreti geçmiş enflasyonun çok üstünde artırmak maliyetleri ve beklentileri yükseltir, dezenflasyonu geciktirir. Kayıt dışılığa ve istihdam kaybına da yol açabilir. Enflasyon düşerse aynı oran, çalışanın alım gücünü yıl boyunca daha iyi korur.",
-   "dikkat": "Yıllık enflasyon kasıma, ücret artışı ise 2027'ye ait; ikisini çıkarıp reel artış hesaplamak yanıltır. Ortalama enflasyon, asgari ücretlinin sepetindeki fiyat artışından farklı olabilir.",
+   "baslik": "İşi Olmak Yoksulluktan Çıkmaya Yetiyor mu?",
+   "tez": "Yoksulluğu yalnız yardım ve ücret zammı üzerinden konuşmak eksik kalır. Belirleyici olan, hanede kaç kişinin düzenli ve güvenceli bir işe erişebildiğidir. İstihdam politikası, iş sayısı kadar işin sürekliliğini ve hanenin toplam gelirini de hedeflemeli.",
+   "zaman": "29 Aralık yoksulluk ve 30 Aralık işgücü verilerinden sonra",
+   "kanca": "TÜİK bu hafta art arda yoksulluk ve yaşam koşulları ile işgücü istatistiklerini açıklayacak. Dünya Bankası'nın yoksulluk raporu da işi merkeze alıyor; raporun ne önerdiğine bakılmalı.",
+   "acilis": "Aynı apartmanda iki aile düşünün: ikisinde de eve bir maaş giriyor. Birinde iş yıl boyu sürüyor, ötekinde birkaç ayda bir kesiliyor. İstatistikte ikisi de çalışan hanesi.",
+   "karsi_gorus": "Yaşlılar, hastalar, engelliler ve bakım yükü olanlar için iş yaratmak çözüm değildir; en hızlı ve hedefli araç gelir desteğidir. Güvence şartını ağırlaştırmak işe almayı pahalılaştırıp kayıt dışılığı artırabilir.",
+   "dikkat": "Göreli yoksulluk oranı medyan gelire bağlıdır; oran düşse de alım gücü gerilemiş olabilir. Araştırmanın gelir referans yılı kontrol edilmeli. İşsizlik oranı ile yoksulluk arasında doğrudan neden-sonuç kurulmamalı.",
    "gundem": [
     {
-     "tur": "haber",
-     "metin": "Yeni asgari ücret 36 bin 521 lira: Tepkiler ne oldu?",
-     "kaynak": "BBC Türkçe",
-     "tarih": "2026-12-23",
-     "link": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "rakam": [
-    "Yıllık enflasyon (TÜFE): %30,08 (Kasım 2026; önceki %29,77, Ekim 2026; kaynak: TÜİK, TCMB sayfasından)"
-   ],
-   "atif": [
-    {
-     "baslik": "Tüketici Fiyat Endeksi (TÜFE) (Kasım 2026)",
-     "kurum": "TÜİK",
-     "yil": "2026",
-     "link": "https://data.tuik.gov.tr/Bulten/Index?p=Tüketici-Fiyat-Endeksi-Kasım-2026-58299&dil=1"
-    }
-   ],
-   "atif_gerekli": [
-    "TÜİK TÜFE, gıda ve kira alt grupları",
-    "TCMB ara hedefleri ve enflasyon tahminleri",
-    "SGK verisi, asgari ücret civarında çalışanların payı"
-   ]
-  },
-  {
-   "kategori": "Makro ve para",
-   "baslik": "Enflasyonla Mücadelenin Zor Cephesi Mutfakta: Haneler İkna Oldu mu?",
-   "tez": "Dezenflasyon yalnız faizle yürümez; hanelerin fiyatların yavaşlayacağına inanması da gerekir. Hanehalkı beklentisindeki yükseliş, Merkez Bankası'nın anlattığı ile insanların yaşadığı arasında mesafe olabileceğini gösteriyor. İletişim politikası piyasadan önce haneye dönmeli.",
-   "zaman": "Ocak ayındaki ilk PPK toplantısından önce",
-   "kanca": "Hanehalkının enflasyon beklentisinin yükseldiği haberi, yeni asgari ücretin açıklandığı günlere denk geldi. Merkez Bankası da 2027 para politikası metnini kısa süre önce yayımladı.",
-   "acilis": "Kiracıya sorun: gelecek yıl kiranız ne kadar artar? Verdiği yanıt, hiçbir politika metnini okumadan, ücret ve tasarruf kararlarını belirliyor.",
-   "karsi_gorus": "Hane beklentileri çoğu zaman yüksek ve dağınık ölçülür; geçmiş fiyatları yansıtır, politikayı pek etkilemez. Fiyatı ve ücreti belirleyenler firmalardır. Asıl izlenmesi gereken firma ve piyasa beklentisidir; enflasyon düşünce haneler de gecikmeyle uyum sağlar.",
-   "dikkat": "Tek bir ayın yükselişi eğilim değildir. Beklenti ile gerçekleşen enflasyon arasındaki ilişkiden neden-sonuç çıkarılmamalı. Ülkeler arası anket bulguları Türkiye'ye doğrudan aktarılmamalı.",
-   "gundem": [
-    {
-     "tur": "haber",
-     "metin": "Hanehalkının enflasyon beklentisi yükseldi",
-     "kaynak": "Habertürk",
-     "tarih": "2026-12-23",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc21sZ2dOT19GNWxlVUp3TnRETjUycFVIcWc4bHpQenVKY0I0SEpjN1ZrU2FhUjBZNHgxakk5cTFFRzVqUWJuTzBFMldSeVZIWGJ5ZWpHSWJZeng2eTZfY2F0ODhsT2xUNU5lTGpKamJKcWVZVERsZjF1OGtzSHFvOU5NQzZOV09ZS1R1Vw?oc=5"
-    }
-   ],
-   "rakam": [],
-   "atif": [
-    {
-     "baslik": "Inflation, households, and central banks around the world",
-     "kurum": "BIS",
-     "yil": "2026",
-     "link": "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world"
+     "tur": "tarih",
+     "metin": "Yoksulluk ve Yaşam Koşulları İstatistikleri (2026)",
+     "kaynak": "TÜİK",
+     "tarih": "2026-12-29"
     },
-    {
-     "baslik": "2027 Para Politikası",
-     "kurum": "TCMB",
-     "yil": "2026",
-     "link": "https://www.tcmb.gov.tr/wps/wcm/connect/ea5d7e65-1943-4d8e-9178-3a1b3e1010db/2027_Para_Politikas%C4%B1_Metni.pdf?MOD=AJPERES"
-    }
-   ],
-   "atif_gerekli": [
-    "TCMB Hanehalkı Beklenti Anketi, on iki ay sonrası beklenti serisi",
-    "TCMB Piyasa Katılımcıları Anketi ve İktisadi Yönelim Anketi beklentileri"
-   ]
-  },
-  {
-   "kategori": "Emek ve gelir",
-   "baslik": "Ücret Eşitsizliğini Yalnız Asgari Ücret mi Azaltır?",
-   "tez": "Alt ücretleri yukarı taşıyan güç yalnız yasal taban değildir. İşveren eleman bulmakta zorlanıyor ve çalışan iş değiştirebiliyorsa pazarlık gücü de artar. Ücret eşitsizliğini konuşurken asgari ücret kadar işgücü talebine ve iş değiştirme imkânına bakmalıyız.",
-   "zaman": "30 Aralık işgücü verisinin ardından",
-   "kanca": "Asgari ücret yeni açıklandı. VoxEU yazısı, Almanya'da ücret eşitsizliğindeki dönüşü yasal asgari ücretten önceye ve sıkılaşan işgücü piyasasına bağlıyor. TCMB tebliği de Türk imalatında işgücü açığını inceliyor.",
-   "acilis": "Sanayi sitesinde camlara asılı eleman aranıyor ilanlarını düşünün. Bu ilanlar, ilçedeki ustanın ücretini resmî taban kadar etkileyebilir mi?",
-   "karsi_gorus": "Almanya'daki sıkılaşma güçlü talep ve kendine özgü kurumlarla birlikte yaşandı. Türkiye'de yüksek enflasyon ve geniş kayıt dışılık altında ücretleri taban belirliyor olabilir. Belirli mesleklerdeki açık, eşitsizliği azaltmak yerine artırabilir de.",
-   "dikkat": "İşsizlik oranı tek başına piyasanın sıkılığını göstermez; %8,3'lük oran atıl işgücünün tamamını göstermez. TCMB tebliğinin sonuçları okunmadan yorumlanmamalı; örneklemi imalattaki firmalardır.",
-   "gundem": [
     {
      "tur": "tarih",
      "metin": "İşgücü İstatistikleri (Kasım 2026)",
@@ -96,86 +29,10 @@
    ],
    "atif": [
     {
-     "baslik": "Labour market tightness and wage inequality: Lessons from Germany’s remarkable reversal",
-     "kurum": "CEPR (VoxEU)",
+     "baslik": "Poverty, Prosperity, and Planet Report 2026 : Jobs at the Center of Poverty Eradication - Overview",
+     "kurum": "Dünya Bankası",
      "yil": "2026",
-     "link": "https://cepr.org/voxeu/columns/labour-market-tightness-and-wage-inequality-lessons-germanys-remarkable-reversal"
-    },
-    {
-     "baslik": "Türkiye’de İşgücü Açığı ve Ücret Dinamikleri: Firma Düzeyinde Bir Analiz",
-     "kurum": "TCMB çalışma tebliği",
-     "yil": "2026",
-     "link": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Yayinlar/Arastirma+Yayinlari/Calisma+Tebligleri/2026/26-23"
-    }
-   ],
-   "atif_gerekli": [
-    "TÜİK atıl işgücü oranı",
-    "TÜİK boş iş istatistikleri",
-    "TCMB tebliğinin ücret dinamiklerine ilişkin bulguları"
-   ]
-  },
-  {
-   "kategori": "Sanayi ve lojistik",
-   "baslik": "Rekabet Hukuku İşçiyi de Korur mu? Otomotivdeki Soruşturmanın Sorusu",
-   "tez": "Rekabet yalnız mal fiyatında değil, işverenlerin çalışan için yarışmasında da gerekir. İşverenlerin ücret ve işe alımda birlikte davranması, çalışanın seçeneğini daraltır. Otomotivde açılan iş gücü soruşturması, emek piyasasını rekabet politikasının merkezine almak için fırsattır.",
-   "zaman": "Soruşturma gündemdeyken, sonuç beklenmeden",
-   "kanca": "Rekabet Kurulu otomotiv sektöründe iş gücü soruşturması başlattı. NBER'de yeni bir çalışma da emek piyasalarında tam rekabetin yerine hangi işveren davranışının geçtiğini sınıyor.",
-   "acilis": "Aynı sanayi bölgesinde iki fabrika düşünün. Birindeki teknisyen ötekine geçmek istediğinde kapı kendiliğinden kapanıyorsa, ücret pazarlığı kimin elindedir?",
-   "karsi_gorus": "Ayrılmaları sınırlayan anlayışlar firmaların eğitim yatırımını koruyabilir; çalışan hemen gidecekse işveren eğitime para harcamaz. Ücret benzerliği de gizli anlaşmadan değil, ortak maliyet ve toplu pazarlıktan doğabilir.",
-   "dikkat": "Soruşturma açılması ihlal saptandığı anlamına gelmez; kapsamı resmî duyurudan okunmalı. ABD bulguları Türkiye'ye doğrudan taşınmamalı. Tek tek firmalar hedef alınmamalı.",
-   "gundem": [
-    {
-     "tur": "haber",
-     "metin": "Rekabet Kurulu otomotiv sektöründe iş gücü soruşturması başlattı",
-     "kaynak": "Doviz.com",
-     "tarih": "2026-12-23",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVIxMThwWFZJV2dkSzI0dUtaR25RVl92YTZGSjdXb2hXaHpBVy1WczBMSlZCZTg5M0RibE55YUF2Qi03RVN5SmN6V2tEblZCbjQxajJENHNZbWlMc2VaTzJRVlU2SlZHWkNPNTVTdzU3SUYzWjJFZ2ZGTHd3Szh0X1J6R1BlNlROcERPNUxYYW1TT2I5OVZwcVBVa1BqeGtSWUxfNGhGMkVCTHZ6MmZXZmRhONIBuAFBVV95cUxPRWNGeVlkdkVNLUJ3YXdOWHBfc1EwUVVENHNzYjRBX3FlMWFpWVBiSnBVV2pZSDd3VklsRkRuaVpLaGNVbmVqMWVwQ25zYnRIMFRyY2RtSnlkN0ZlODNYZTRhTUMxSi0tS0lKU25NVWtVWllycTd1a2p5b2hwWWk5amc0UVhKOTVGcmZuOV9ka3hRTWdzbG13WTlmSXZHbHprUXJ1WWx0NFhLQkN4dVc1VlBQLXpXTGNR?oc=5"
-    }
-   ],
-   "rakam": [],
-   "atif": [
-    {
-     "baslik": "Conduct in U.S. Labor Markets",
-     "kurum": "NBER",
-     "yil": "2026",
-     "link": "https://www.nber.org/papers/w36153"
-    },
-    {
-     "baslik": "Türkiye’de İşgücü Açığı ve Ücret Dinamikleri: Firma Düzeyinde Bir Analiz",
-     "kurum": "TCMB çalışma tebliği",
-     "yil": "2026",
-     "link": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Yayinlar/Arastirma+Yayinlari/Calisma+Tebligleri/2026/26-23"
-    }
-   ],
-   "atif_gerekli": [
-    "Rekabet Kurumu soruşturma duyurusu ve emek piyasasına ilişkin önceki kararları",
-    "SGK verisi, otomotivde istihdam ve ücretler",
-    "İllere göre otomotiv istihdam yoğunlaşması"
-   ]
-  },
-  {
-   "kategori": "Teknoloji ve verimlilik",
-   "baslik": "Yapay Zekâ Pastayı Büyütürse Dilimi Kim Alacak?",
-   "tez": "Yapay zekâ tartışması verimlilik artışında takılıp kalmamalı. Kazancın büyük bölümü sermaye sahiplerine gidiyorsa, büyüyen bir ekonomide birçok hane geride kalabilir. Bu yüzden beceri politikası kadar servet ve gelir dağılımı da gündeme girmeli.",
-   "zaman": "Yıl sonu değerlendirmeleriyle birlikte",
-   "kanca": "Bir VoxEU yazısındaki modelde GSYH'yi %10 artıran yapay zekâ patlaması, Amerikalıların %61'ini ve Avrupalıların %68'ini daha kötü durumda bırakıyor. Türkiye'nin 2026 gelir dağılımı istatistikleri de yeni yayımlandı.",
-   "acilis": "Ofiste bir işi artık yarı sürede yapıyorsunuz. Kazanılan zaman size mi kalacak, maaşınıza mı yansıyacak, yoksa şirketin kârına mı yazılacak?",
-   "karsi_gorus": "Sonuç modelin varsayımlarına bağlıdır. Ucuzlayan hizmetler ve yeni işler emeğin payını koruyabilir. NBER'deki bir model, gençlerin öğrendiği yer değiştiğinde ucuz yapay zekânın deneyimin değerini aşındırmadığını, artırdığını savunuyor.",
-   "dikkat": "Model sonucu tahmin değil, senaryodur; ABD ve Avrupa servet dağılımına dayanır. Türkiye'de hisse sahipliği ve istihdam yapısı farklıdır. Gelir dağılımı ile yapay zekâ arasında neden-sonuç kurulmamalı.",
-   "gundem": [],
-   "rakam": [],
-   "atif": [
-    {
-     "baslik": "Who owns growth: Household portfolios and political support for AI",
-     "kurum": "CEPR (VoxEU)",
-     "yil": "2026",
-     "link": "https://cepr.org/voxeu/columns/who-owns-growth-household-portfolios-and-political-support-ai"
-    },
-    {
-     "baslik": "Where the Young Learn: AI and the Pipeline of Experts",
-     "kurum": "NBER",
-     "yil": "2026",
-     "link": "https://www.nber.org/papers/w36166"
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ySEZTYl9uWERrUks0aDYwNDFUVm5IbTVHZ1NpSmFDaTNLMGQ5WnhQWGo5OGtmQ0g3eVBWV0JZYngyY0hmSDBHbm92YTZsY2JLZGNWZ2ZxTkc1TEtLLUhUSmgyalVjRzk3c212U2h2aXpYUUsw?oc=5"
     },
     {
      "baslik": "Gelir Dağılımı İstatistikleri (2026)",
@@ -185,8 +42,203 @@
     }
    ],
    "atif_gerekli": [
-    "TÜİK Gelir Dağılımı İstatistikleri, emek ve sermaye gelirlerinin payı",
-    "TÜİK girişimlerde yapay zekâ kullanımı"
+    "TÜİK Yoksulluk ve Yaşam Koşulları, çalışanlarda yoksulluk oranı",
+    "TÜİK atıl işgücü oranı",
+    "TÜİK hanede çalışan kişi sayısına göre yoksulluk"
+   ]
+  },
+  {
+   "kategori": "Sanayi ve lojistik",
+   "baslik": "'Made in EU' Kapısında Gümrük Birliği Yeter mi?",
+   "tez": "Türkiye'nin 'Made in EU' dosyasındaki savı yalnız gümrük birliği üyeliğine dayanmamalı. Asıl gösterilmesi gereken, Türk tedarikçinin Avrupa üretiminde bağımlılık riskini azaltan bir ortak olduğudur. Bunu sektör ve girdi düzeyinde veriyle anlatmak gerekir.",
+   "zaman": "31 Aralık dış ticaret verisinin ardından",
+   "kanca": "Ticaret Bakanlığı otomotiv temsilcileriyle 'Made in EU' gündemini görüştü, yol haritasının güncelleneceğini açıkladı. NBER'deki yeni çalışmalar da tedarik bağımlılığının nasıl ölçüleceğini tartışıyor.",
+   "acilis": "Avrupa'da satılan bir otomobilin kablosunu, koltuğunu, camını düşünün. Bir kısmı Türkiye'de üretiliyorsa o araba ne kadar Avrupalıdır?",
+   "karsi_gorus": "Yerlilik tercihinin amacı üretimi ve işi Birlik içinde tutmaktır; dışarıdaki her tedarikçi de kendini güvenilir ortak diye sunabilir. Kapsam siyasi pazarlıkla belirlenir, bağımlılık ölçümü sonucu pek değiştirmez.",
+   "dikkat": "Kapsam ve koşullar kesinleşmeden kayıp ya da kazanç hesabı yapılmamalı. Doğrudan ihracat payı, tedarik zincirindeki dolaylı bağımlılığı göstermez. Sektör temsilcisinin ve bakanlığın açıklaması bağımsız kanıt değildir.",
+   "gundem": [
+    {
+     "tur": "tarih",
+     "metin": "Dış Ticaret İstatistikleri (Kasım 2026)",
+     "kaynak": "TÜİK",
+     "tarih": "2026-12-31"
+    },
+    {
+     "tur": "haber",
+     "metin": "Ticaret Bakanlığı'ndan \"Made in EU\" açıklaması: Yol haritası güncelleniyor",
+     "kaynak": "BloombergHT",
+     "tarih": "2026-12-24",
+     "link": "https://www.bloomberght.com/ticaret-bakanligi-ndan-made-in-eu-aciklamasi-yol-haritasi-guncelleniyor-3798779"
+    },
+    {
+     "tur": "haber",
+     "metin": "Türkiye-AB ekonomik ilişkilerinde 2027'nin gündemi Gümrük Birliği ve \"Made in Europe\" olacak",
+     "kaynak": "Anadolu Ajansı",
+     "tarih": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDNxUFpvbkEyM2FzRWhCVE1NRGFIN2h4OFVWZHJQSktmVHdTLVVkNlFMOHNXdjBGQXd3RExNVTRRaUFMZ1cySnRXcVFBYkEyYTNKMzJLbG1mYXlFQUtLYWU1UDMxeGkyXzZqOHF5cDlIcl9FT0JjR3hWTWowc3hlTlVPcTVSMjlxSW9yN0hGdEJVSGEtZmRiVnMzcXgxd2N5WmV6YXIzOG80YThmdHozNi1rbTRld0w0NkUxLWJYR2JSYUNOU25oUkJjRQ?oc=5"
+    }
+   ],
+   "rakam": [],
+   "atif": [
+    {
+     "baslik": "Measuring Hidden Inter-dependence: A Conceptual Framework and an Application to US-China Linkages",
+     "kurum": "NBER",
+     "yil": "2026",
+     "link": "https://www.nber.org/papers/w36163"
+    },
+    {
+     "baslik": "Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking",
+     "kurum": "NBER",
+     "yil": "2026",
+     "link": "https://www.nber.org/papers/w36182"
+    },
+    {
+     "baslik": "Dış Ticaret İstatistikleri (Ekim 2026)",
+     "kurum": "TÜİK",
+     "yil": "2026",
+     "link": "https://data.tuik.gov.tr/Bulten/Index?p=Dış-Ticaret-İstatistikleri-Ekim-2026-58241&dil=1"
+    }
+   ],
+   "atif_gerekli": [
+    "Avrupa Komisyonu'nun 'Made in EU' metni ve ülke kapsamı",
+    "TÜİK dış ticaret, AB'ye motorlu taşıt ve parça ihracatı",
+    "OECD TiVA, ihracattaki katma değer bağlantıları"
+   ]
+  },
+  {
+   "kategori": "Makro ve para",
+   "baslik": "Faizi Merkez Bankası Belirler, Borcun Faturasını Kim?",
+   "tez": "2027'de dezenflasyonu yalnız politika faizinden okumak yanıltır. Uzun vadeli borçlanma maliyeti, bütçeye ve borcun seyrine duyulan güvene de bağlıdır. Bu yüzden yeni bütçenin uygulanması, para politikası kadar yakından izlenmeli.",
+   "zaman": "Yıl sonu bütçe sonuçları açıklanmadan önce",
+   "kanca": "2027 bütçesi Meclis'ten geçti. Politika faizi %36,00 düzeyinde. IMF, yükselen borcun uzun vadeli faizleri yukarı itmeyi sürdürdüğünü başlığa taşıdı; yazının gerekçelerine bakılmalı.",
+   "acilis": "Konut ya da işletme kredisi bekleyen biri Merkez Bankası toplantısını izliyor. Oysa uzun vadeli paranın fiyatında devletin ne kadar borçlanacağı da rol oynar.",
+   "karsi_gorus": "Türkiye'de uzun vadeli faizleri asıl enflasyon beklentisi ve risk primi belirler. Kamu borcunun milli gelire oranı birçok ülkeye göre düşükse, maliye üzerinde fazla durmak asıl sorun olan fiyatlama davranışını gölgede bırakır.",
+   "dikkat": "Küresel ya da gelişmiş ülke bulguları Türkiye'ye doğrudan taşınmamalı. Borç stokunun TL tutarı enflasyonla büyür; milli gelire oranı ve döviz payı ayrıca bakılmalı. Tek ayın bütçe sonucu yılın eğilimini göstermez.",
+   "gundem": [
+    {
+     "tur": "haber",
+     "metin": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi TBMM Genel Kurulu'nda kabul edildi",
+     "kaynak": "Anadolu Ajansı",
+     "tarih": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHg0TVNnYzJINEUwWHVaSlZIZHRzSnJtWTRsWTdyazdwRkxuSGlnQldUTk53TFNGMUUxZWU3S1lBRW5lYVJ4bkRaRHk2Y3Atczg4S2lodnJOWlR4OUJmcDBvWDh1QnVEN1hOaEt2QUdoQnpmQllKUTJwVEstbkstcDFDdXR3SjBELVY1QlU3VmowMkJFWDZJWVhVOTA0OEZFMVVrM1pPVkVOb0ZULUdud05nU1dSaFNHeWpmbg?oc=5"
+    }
+   ],
+   "rakam": [
+    "Politika faizi: %36,00 (Yürürlük: 23.10.2026; önceki %37,00, 23.01.2026; kaynak: TCMB)"
+   ],
+   "atif": [
+    {
+     "baslik": "Rising Debt Continues to Push Up Long-Term Interest Rates",
+     "kurum": "IMF",
+     "yil": "2026",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVnZPbTd0djV3YUcyVHcySk1UdHo2cXliYjRrRURFVGtSLXVXSkFPQ2VEaUcxQkpyQVNJaGZWQnNHR2pVTVRUUlEtU2s5NEdwdnNVVVVTVm1uVVNSalhqSGRyVUEyeFhDRUNidWNqVUQ5QmFqa09UNC11UzdISkRPclFlYnV3cjZZcjBqOUdvVGNwQ2gtTlNLaGlScXROSkpBZXE2bHAtREpoZw?oc=5"
+    },
+    {
+     "baslik": "30 Kasım 2026 Tarihi İtibarıyla Merkezi Yönetim Borç Stoku",
+     "kurum": "Hazine ve Maliye Bakanlığı",
+     "yil": "2026",
+     "link": "https://api.hmb.gov.tr/2026/12/21/30-kasim-2026-tarihi-itibariyla-merkezi-yonetim-borc-stoku/"
+    },
+    {
+     "baslik": "2026 Kasım Merkezi Yönetim Bütçe Gerçekleşmeleri",
+     "kurum": "Hazine ve Maliye Bakanlığı",
+     "yil": "2026",
+     "link": "https://api.hmb.gov.tr/2026/12/15/2026-kasim-merkezi-yonetim-butce-gerceklesmeleri/"
+    },
+    {
+     "baslik": "2027 Para Politikası",
+     "kurum": "TCMB",
+     "yil": "2026",
+     "link": "https://www.tcmb.gov.tr/wps/wcm/connect/ea5d7e65-1943-4d8e-9178-3a1b3e1010db/2027_Para_Politikas%C4%B1_Metni.pdf?MOD=AJPERES"
+    }
+   ],
+   "atif_gerekli": [
+    "Hazine borç stokunun milli gelire oranı ve döviz payı",
+    "Uzun vadeli devlet tahvili faizi ve CDS primi",
+    "2027 bütçesinde faiz ödeneği"
+   ]
+  },
+  {
+   "kategori": "Teknoloji ve verimlilik",
+   "baslik": "Yapay Zekâ Balonu Patlarsa Faturayı Kim Öder?",
+   "tez": "ABD için yatırımın ithalata dayanması bir tampon olabilir. Ama ABD'nin kısacağı ithalat başkalarının ihracatıdır. Türkiye yapay zekâyı yalnız verimlilik fırsatı diye değil, dış talep ve finansman riski olarak da konuşmalı.",
+   "zaman": "Yıl sonu ve 2027 görünümü yazılarıyla birlikte",
+   "kanca": "PIIE çalışması, yapay zekâ patlaması balon çıkarsa ne olacağını soruyor ve düşen ithalatın ABD'deki darbeyi yumuşatacağını savunuyor. TCMB'nin yapay zekâ yatırımları ile Türkiye'nin ihracat payını ele alan analizi de haber oldu.",
+   "acilis": "Yapay zekâyı telefonunuzdaki asistan sanmayın. Arkasında binalar, çipler, kablolar ve elektrik var. Bu siparişler bir gün durursa hangi fabrikanın telefonu susar?",
+   "karsi_gorus": "Türkiye'nin yapay zekâ donanım zincirindeki yeri sınırlıysa doğrudan ticaret etkisi küçük kalır. Balonun sönmesi enerji ve sermaye talebini azaltırsa, enerji ithal eden bir ülke bundan kazançlı bile çıkabilir.",
+   "dikkat": "Balon olduğu kanıtlanmış değil; çalışma bir senaryo inceliyor. TCMB analizinin bulgusu, metni okunmadan aktarılmamalı. Hisse değerlemesi ya da yatırım kararı üzerine öneriye dönüşmemeli.",
+   "gundem": [
+    {
+     "tur": "haber",
+     "metin": "TCMB'den \"Yapay Zeka Yatırımları Türkiye'nin Küresel İhracattaki Payını Nasıl Etkiliyor?\" analizi",
+     "kaynak": "Habertürk",
+     "tarih": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZkxhQ0NpRGZoeFVsVGM2Y051dGNWaEJSWVU1Y05EYzl6eTlkSnRXemt1Y29qV1ZGeEpyTW8tWGViOXk0YkllR3MtZm02WHNrTHB3QklnOHJaTU9mUHdVM0Yzek5ueDNoRkFRLVFHaVJlbUdDNTIzZUNPSHE5emNxMGM5S05UT084OTYxckhhRHN6cGdmaVA4OWhhcTBRTnRGMjZIVjNWeWdrTWNlaWszZC1Qek9MVGFFMEZyVzZlX21uakRGRnVFYlo2WE1hU2NqYkE?oc=5"
+    }
+   ],
+   "rakam": [],
+   "atif": [
+    {
+     "baslik": "What if the AI boom is a bubble and it bursts?",
+     "kurum": "PIIE",
+     "yil": "2026",
+     "link": "https://www.piie.com/publications/working-papers/2026/what-if-ai-boom-bubble-and-it-bursts"
+    },
+    {
+     "baslik": "Investment Tournaments",
+     "kurum": "NBER",
+     "yil": "2026",
+     "link": "https://www.nber.org/papers/w36195"
+    },
+    {
+     "baslik": "Tariffs, investment, and the missing trade collapse",
+     "kurum": "CEPR (VoxEU)",
+     "yil": "2026",
+     "link": "https://cepr.org/voxeu/columns/tariffs-investment-and-missing-trade-collapse"
+    }
+   ],
+   "atif_gerekli": [
+    "TCMB'nin yapay zekâ yatırımları ve ihracat payı analizi",
+    "TÜİK dış ticaret, elektrikli makine ve ekipman ihracatı",
+    "TCMB ödemeler dengesi, portföy akımları"
+   ]
+  },
+  {
+   "kategori": "Kocaeli ve bölge",
+   "baslik": "Kocaeli Çok Üretiyor; Bunun Ne Kadarı Kocaeli'de Kalıyor?",
+   "tez": "İl bazında gayrisafi yurt içi hasıla, o ilde yapılan üretimi ölçer; hanelerin eline geçen geliri ölçmez. Sanayi ve liman kentinde başarı, kişi başı üretimle birlikte ücretler, yerleşiklerin geliri ve yaşam maliyetiyle değerlendirilmeli.",
+   "zaman": "Yıl sonu bölge ekonomisi değerlendirmesinde",
+   "kanca": "TÜİK 2025 il bazında hasılayı bu ay yayımladı. Dünya Bankası da limanlarda istihdamı sürdürmek için daha çok ve daha akıllı yatırım gerektiğini başlığa taşıdı; gerekçesine bakılmalı.",
+   "acilis": "Körfez kıyısında gemiler yükleniyor, fabrikaların vardiyası değişiyor. Aynı saatte bir çalışan kira ilanlarına bakıyor. Bu iki görüntü aynı refahı mı anlatıyor?",
+   "karsi_gorus": "Yüksek üretim yerel istihdam, ücret, tedarikçi siparişi ve belediye geliri demektir; etkisi il sınırında da komşu illerde de hissedilir. Verimli kümelenmeyi gelir dağılımı ölçütleriyle yargılamak yatırımı caydırabilir.",
+   "dikkat": "İl hasılası ile hane geliri aynı şey değildir. Başka ilden gelip çalışanlar ve merkezi başka ilde olan şirketler karşılaştırmayı bozar. Cari fiyatlarla yıllık artış enflasyondan arındırılmadan reel büyüme sayılmamalı.",
+   "gundem": [],
+   "rakam": [],
+   "atif": [
+    {
+     "baslik": "İl Bazında Gayrisafi Yurt İçi Hasıla (2025)",
+     "kurum": "TÜİK",
+     "yil": "2026",
+     "link": "https://data.tuik.gov.tr/Bulten/Index?p=İl-Bazında-Gayrisafi-Yurt-İçi-Hasıla-2025-58162&dil=1"
+    },
+    {
+     "baslik": "Why seaports need more – and smarter – investment to sustain jobs",
+     "kurum": "Dünya Bankası",
+     "yil": "2026",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0VJUk9TSWlvSEJZcFdkcmYxenFhd1FWZ2cwV0JlUEEzM1pvTkZsdXF2Y0FGVTk2U1NVbFZsVVlnUUhrd3dTUEJHbkNEd2lPS0RtOWI5eHg4Yk1jNTE3elN3SjBKaS1EemthMGJ5ZFdBTGR4QllycUdVMHJnd3RQUkwxRkhyZEhhaG42UW5nZHBvdFBZUzRJb3FUTjJmRGdCTkw5dkRLeV8?oc=5"
+    },
+    {
+     "baslik": "Gelir Dağılımı İstatistikleri (2026)",
+     "kurum": "TÜİK",
+     "yil": "2026",
+     "link": "https://data.tuik.gov.tr/Bulten/Index?p=Gelir-Dağılımı-İstatistikleri-2026-58147&dil=1"
+    }
+   ],
+   "atif_gerekli": [
+    "TÜİK il bazında kişi başı GSYH, Kocaeli",
+    "SGK il bazında ortalama prime esas kazanç",
+    "TÜİK bölgesel gelir dağılımı, Kocaeli'nin yer aldığı bölge",
+    "Kocaeli limanlarında elleçlenen yük"
    ]
   }
  ]
